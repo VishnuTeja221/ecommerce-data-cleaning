@@ -1,0 +1,1001 @@
+order_id,customer_name,email,product_category,product_name,quantity,unit_price,order_date,ship_date,country,payment_method,customer_phone
+1001,Scott Moore,scott.moore@email.com,Toys,Remote Car,5,29.99,04/05/2023,2023-04-07,AUS,PayPal,555-0658
+1001,Scott Moore,scott.moore@email.com,Toys,Remote Car,5,29.99,04/05/2023,2023-04-07,AUS,PayPal,555-0658
+1002,Olivia Young,olivia.young@email.com,Apparel,Running Shoes,5,60.0,2023-02-06,2023-01-20,Australia,Bank Transfer,555-0779
+1002,Olivia Young,olivia.young@email.com,Apparel,Running Shoes,5,60.0,2023-02-06,2023-01-20,Australia,Bank Transfer,555-0779
+1003,Ava Baker,ava.baker@email.com,Beauty,Lipstick,2,18.99,2023-06-12,2023-01-08,Australia,PayPal,555-0152
+1004,Robert Campbell,robert.campbell@email.com,Apparel,T-Shirt,2,15.0,06/23/2023,31/05/2023,australia,Debit Card,
+1005,Lily Bell,lily.bell@email.com,Toys,Lego Set,5,49.99,05/06/2023,03/06/2023,UK,PayPal,555-0132
+1006,Emily Carter,emily.carter@email.com,Apparel,Winter Jacket,2,150.0,2023-03-28,,australia,Credit Card,555-0119
+1007,Ryan Mitchell,ryan.mitchell@email.com,Books,Biography,1,18.0,08/06/2023,2023-01-17,Australia,,555-0558
+1008,Charlotte Scott,charlotte.scott@email.com,Beauty,Face Cream,5,27.0,26/06/2023,02/03/2023,UK,,555-0280
+1009,Jason Allen,JASON.ALLEN@EMAIL.COM,Toys,Puzzle,1,9.99,05/31/2023,2023-02-07,Germany,Credit Card,
+1010,Lily Doe,LILY.DOE@EMAIL.COM,Electronics,Webcam,1,34.99,2023-06-01,2023-06-07,uk,Bank Transfer,
+1011,Sofia Allen,sofia.allen@email.com,Home & Kitchen,Toaster,-1,25.99,16/05/2023,2023-01-26,AUS,Bank Transfer,555-0963
+1012,Amanda Brown,amanda.brown@email.com,  Books  ,Fiction Novel,1,12.5,25/01/2023,31/05/2023,United States,,555-0161
+1013,James  Bell,james.bell@email.com,Apparel,Jeans,3,55.0,2023-02-27,2023-06-09,uk,Credit Card,
+1014,Zoe  Martin,zoe.martin@email.com,Toys,Puzzle,4,9.99,05/04/2023,2023-05-26,UK,Debit Card,555-0394
+1015,Adam Doe,adam.doe@email.com,Toys,Action Figure,1,24.99,01/02/2023,05/02/2023,Germany,Credit Card,555-0185
+1016,  Natalie Moore  ,natalie.moore@email.com,Toys,Board Game,4,34.99,2023-14-30,2023-06-08,australia,Debit Card,555-0342
+1017,Victoria Patel,victoria.patel@email.com,Toys,Puzzle,3,9.99,01/27/2023,2023-02-09,Canada,Debit Card,
+1018,  Chris Johnson  ,chris.johnson@email.com,Apparel,  Jeans  ,1,55.0,2023-04-29,2023-03-15,U.S.A.,,555-0415
+1019,Chloe Cook,CHLOE.COOK@EMAIL.COM,Electronics,Smartwatch,1,199.99,01/22/2023,04/23/2023,uk,Debit Card,555-0223
+1020,Ella Lopez,ella.lopez@email.com,Apparel,Running Shoes,1,60.0,2023-06-28,22/01/2023,uk,Credit Card,555-0548
+1021,Ryan Carter,ryan.carter@email.com,Books,Cookbook,2,22.0,2023-03-17,2023-05-15,Canada,Debit Card,555-0349
+1022,Sarah Davis,sarah.davis@email.com,Beauty,Perfume,2,65.0,19/02/2023,2023-04-23,United Kingdom,Credit Card,555-0749
+1023,Daniel Parker,DANIEL.PARKER@EMAIL.COM,Home & Kitchen,Toaster,5,25.99,01/24/2023,2023-01-07,canada,Debit Card,555-0538
+1024,Lisa  Nelson,lisa.nelson@email.com,Beauty,Perfume,5,65.0,03/07/2023,2023-06-05,USA,,555-0220
+1025,Eric White,ERIC.WHITE@EMAIL.COM,Toys,Action Figure,2,24.99,2023-06-21,2023-05-15,CA,Debit Card,
+1026,,EMILY.ADAMS@EMAIL.COM,Home & Kitchen,Kettle,5,22.5,02/16/2023,2023-04-28,AUS,PayPal,555-0221
+1027,Nathan  Edwards,nathan.edwards@email.com,Apparel,Summer Dress,1,45.0,2023-04-23,2023-06-27,australia,Debit Card,555-0161
+1028,Natalie Campbell,NATALIE.CAMPBELL@EMAIL.COM,Books,Biography,5,,22/04/2023,2023-01-15,uk,Debit Card,555-0395
+1029,Olivia Scott,olivia.scott@email.com,Beauty,Perfume,3,65.0,05/02/2023,2023-13-05,US,Credit Card,
+1030,Rachel Parker,rachel.parker@email.com,  Books  ,Fiction Novel,3,12.5,19/05/2023,06/29/2023,US,,
+1031,Emma Scott,emma.scott@email.com,Beauty,  Perfume  ,-1,65.0,01/19/2023,2023-04-26,AUS,Credit Card,555-0925
+1032,Mike Baker,mike.baker@email.com,Home & Kitchen,Toaster,-1,25.99,20/02/2023,2023-05-17,U.S.A.,Credit Card,555-0581
+1033,  Matthew Smith  ,matthew.smith@email.com,Toys,Board Game,1,34.99,14/06/2023,2023-06-25,germany,Debit Card,555-0499
+1034,Emily Clark,emily.clark@email.com,Electronics,Laptop Stand,2,29.99,03/05/2023,2023-04-09,United Kingdom,Credit Card,
+1035,Adam Parker,adam.parker@email.com,  Home & Kitchen  ,Cutting Board,3,,2023-06-02,,United Kingdom,Debit Card,
+1036,  Sofia Turner  ,sofia.turner@email.com,Toys,Remote Car,1,29.99,06/04/2023,02/06/2023,United States,,555-0617
+1037,Mike Lopez,mike.lopez@email.com,Toys,Action Figure,-1,24.99,25/05/2023,,germany,,555-0696
+1038,Chris Campbell,chris.campbell@email.com,Toys,Remote Car,4,29.99,2023-05-27,04/18/2023,Canada,Bank Transfer,555-0690
+1039,Lily Adams,lily.adams@email.com,Apparel,Jeans,3,55.0,05/04/2023,03/18/2023,uk,,555-0204
+1040,Daniel Johnson,daniel.johnson@email.com,Home & Kitchen,  Toaster  ,1,25.99,24/04/2023,18/05/2023,U.S.A.,Bank Transfer,555-0211
+1041,Chris Martin,chris.martin@email.com,Electronics,USB Cable,1,8.99,06/16/2023,2023-03-15,australia,Bank Transfer,555-0775
+1042,Chris Turner,chris.turner@email.com,Electronics,Wireless Mouse,2,19.99,2023-03-14,05/07/2023,U.S.A.,PayPal,
+1043,Joshua Edwards,JOSHUA.EDWARDS@EMAIL.COM,Toys,Action Figure,1,24.99,2023-02-05,2023-03-08,usa,Bank Transfer,555-0934
+1044,Matthew Patel,matthew.patel@email.com,Apparel,Hoodie,1,40.0,06/07/2023,2023-02-09,United Kingdom,Credit Card,555-0713
+1045,Olivia Nelson,OLIVIA.NELSON@EMAIL.COM,Electronics,Wireless Mouse,-1,19.99,05/18/2023,2023-04-24,CA,Debit Card,555-0683
+1046,  Sarah King  ,sarah.king@email.com,Home & Kitchen,Cutting Board,1,,2023-01-17,,uk,Bank Transfer,555-0373
+1047,Natalie Phillips,natalie.phillips@email.com,Beauty,Nail Polish,1,7.99,2023-02-15,2023-02-27,UK,Credit Card,
+1048,Victoria Fisher,VICTORIA.FISHER@EMAIL.COM,Home & Kitchen,Air Fryer,1,120.0,2023-06-03,,United States,Debit Card,555-0529
+1049,Jason Evans,jason.evans@email.com,Home & Kitchen,Coffee Maker,2,65.0,2023-02-14,,DE,PayPal,555-0865
+1050,Eric Green,eric.green@email.com,Toys,Board Game,4,34.99,04/03/2023,26/04/2023,canada,Bank Transfer,555-0646
+1051,Jane Phillips,jane.phillips@email.com,  Home & Kitchen  ,Air Fryer,1,120.0,06/28/2023,24/03/2023,Australia,PayPal,555-0303
+1052,Justin Lee,justin.lee@email.com,Beauty,Shampoo,1,11.5,17/04/2023,04/08/2023,DE,,555-0865
+1053,  Amanda Campbell  ,amanda.campbell@email.com,Electronics,,1,8.99,2023-01-02,2023-15-18,USA,,555-0411
+1053,  Amanda Campbell  ,amanda.campbell@email.com,Electronics,,1,8.99,2023-01-02,2023-15-18,USA,,555-0411
+1054,David Phillips,david.phillips@email.com,Toys,Action Figure,1,24.99,2023-01-28,08/06/2023,Australia,Credit Card,
+1055,Sophia Brown,sophia.brown@email.com,Beauty,Face Cream,1,27.0,2023-03-26,02/28/2023,AUS,Credit Card,555-0723
+1056,  Chloe Cook  ,chloe.cook@email.com,Books,Fiction Novel,2,12.5,10/04/2023,2023-06-26,CA,Credit Card,555-0384
+1057,Chloe Green,chloe.green@email.com,Apparel,Jeans,4,55.0,2023-04-08,2023-03-05,DE,PayPal,
+1058,Olivia Martin,olivia.martin@email.com,Books,Fiction Novel,1,12.5,02/06/2023,,Germany,Debit Card,555-0584
+1059,Lisa Nelson,lisa.nelson@email.com,Apparel,T-Shirt,1,15.0,2023-06-10,01/28/2023,CA,Debit Card,555-0236
+1060,David Wilson,david.wilson@email.com,Books,Biography,2,18.0,04/03/2023,11/04/2023,AUS,Credit Card,555-0774
+1061,Jonathan Foster,jonathan.foster@email.com,Home & Kitchen,Kettle,2,22.5,2023-04-19,2023-05-03,CA,PayPal,555-0358
+1062,Adam Scott,adam.scott@email.com,  Toys  ,Board Game,3,34.99,2023-01-03,05/13/2023,Australia,Credit Card,555-0891
+1063,Daniel Baker,daniel.baker@email.com,Books,Cookbook,-1,22.0,2023-04-23,2023-01-30,Australia,Bank Transfer,555-0694
+1064,Emily Adams,emily.adams@email.com,Electronics,Webcam,2,34.99,01/02/2023,2023-01-17,australia,Credit Card,555-0788
+1065,Victoria Walker,victoria.walker@email.com,Beauty,Lipstick,1,18.99,03/03/2023,2023-02-06,UK,Debit Card,555-0819
+1066,Lily Bell,lily.bell@email.com,Books,Cookbook,2,22.0,2023-06-17,2023-04-24,DE,,
+1067,Emma Perez,emma.perez@email.com,Toys,Lego Set,5,49.99,06/17/2023,26/04/2023,Australia,PayPal,555-0416
+1068,Brian  Adams,brian.adams@email.com,Toys,Action Figure,-1,24.99,24/03/2023,2023-05-12,Germany,Bank Transfer,555-0267
+1069,,charlotte.scott@email.com,Books,Self-Help  Guide,1,16.5,12/05/2023,2023-04-27,United States,,555-0280
+1070,Nina Nelson,nina.nelson@email.com,  Apparel  ,Summer Dress,2,45.0,2023-05-25,2023-01-13,Germany,PayPal,555-0434
+1071,  David Phillips  ,DAVID.PHILLIPS@EMAIL.COM,Electronics,  Webcam  ,3,34.99,06/16/2023,06/29/2023,uk,Debit Card,555-0259
+1072,Olivia Campbell,olivia.campbell@email.com,Books,Fiction Novel,2,12.5,22/03/2023,02/04/2023,USA,Credit Card,
+1073,Jason Perez,jason.perez@email.com,Books,Biography,1,18.0,22/05/2023,18/06/2023,usa,Credit Card,555-0218
+1074,Jane Baker,jane.baker@email.com,Home & Kitchen,Coffee Maker,4,65.0,2023-01-19,,canada,,555-0854
+1075,Jane Edwards,jane.edwards@email.com,Home & Kitchen,,-1,120.0,2023-06-16,2023-03-03,DE,PayPal,555-0256
+1076,Victoria White,VICTORIA.WHITE@EMAIL.COM,Toys,Action Figure,1,24.99,2023-01-31,2023-05-15,uk,Credit Card,555-0896
+1077,George Perez,george.perez@email.com,Home  & Kitchen,Blender,5,89.99,2023-01-10,23/03/2023,Canada,Debit Card,555-0716
+1078,,,,,,,,,,,
+1078,  Ella Fisher  ,ella.fisher@email.com,Apparel,Jeans,2,55.0,2023-04-05,05/20/2023,canada,Debit Card,
+1079,Amelia Baker,amelia.baker@email.com,Electronics,Bluetooth Speaker,2,45.5,16/04/2023,2023-05-29,CA,Debit Card,555-0151
+1080,John Davis,john.davis@email.com,Home  & Kitchen,Cutting  Board,1,14.99,30/04/2023,2023-02-23,canada,PayPal,555-0871
+1081,Mike Lopez,mike.lopez@email.com,Apparel,  Winter Jacket  ,1,150.0,05/21/2023,2023-13-05,AUS,Credit Card,
+1082,Eric Green,eric.green@email.com,  Apparel  ,Running Shoes,1,60.0,2023-05-27,2023-01-08,usa,Bank Transfer,555-0911
+1083,Lily Evans,lily.evans@email.com,Home & Kitchen,Coffee  Maker,2,65.0,2023-06-11,2023-04-02,Germany,Bank Transfer,555-0770
+1084,George Smith,george.smith@email.com,Electronics,Bluetooth Speaker,2,45.5,2023-05-28,02/14/2023,usa,Bank Transfer,555-0172
+1085,Sophia Brown,sophia.brown@email.com,Home  & Kitchen,Cutting Board,2,,03/26/2023,15/02/2023,Australia,Debit Card,555-0723
+1086,Eric Clark,eric.clark@email.com,Beauty,  Perfume  ,3,65.0,07/06/2023,2023-02-14,DE,,555-0884
+1087,Sofia  Lee,SOFIA.LEE@EMAIL.COM,  Toys  ,Lego Set,5,49.99,30/03/2023,23/01/2023,usa,Bank Transfer,555-0255
+1088,Daniel Phillips,DANIEL.PHILLIPS@EMAIL.COM,Books,  Comic Book  ,2,9.99,2023-03-17,19/01/2023,USA,PayPal,555-0981
+1089,Jane Patel,jane.patel@email.com,Home  & Kitchen,Air  Fryer,4,120.0,19/06/2023,2023-04-11,germany,Credit Card,555-0508
+1090,  Adam Davis  ,adam.davis@email.com,  Apparel  ,Running Shoes,-1,60.0,04/05/2023,30/04/2023,United Kingdom,,555-0260
+1091,Victoria White,victoria.white@email.com,Books,Comic Book,5,9.99,2023-03-18,01/09/2023,canada,PayPal,555-0896
+1092,Samantha Lee,SAMANTHA.LEE@EMAIL.COM,Electronics,Smartwatch,-1,199.99,2023-05-14,,United Kingdom,Credit Card,555-0334
+1093,Ella Smith,ella.smith@email.com,Apparel,T-Shirt,5,15.0,14/02/2023,2023-06-24,Australia,Bank Transfer,555-0868
+1094,Chloe Green,chloe.green@email.com,Home & Kitchen,Toaster,5,25.99,2023-04-17,2023-04-15,United Kingdom,PayPal,555-0158
+1095,Daniel Johnson,daniel.johnson@email.com,Books,Fiction Novel,3,12.5,2023-04-29,01/08/2023,United Kingdom,Bank Transfer,
+1096,Charlotte Phillips,charlotte.phillips@email.com,Home & Kitchen,Kettle,2,22.5,2023-04-15,2023-06-24,uk,Debit Card,555-0777
+1097,Jason Evans,jason.evans@email.com,Toys,Board Game,1,,15/06/2023,17/01/2023,uk,,555-0865
+1098,Jonathan Hall,jonathan.hall@email.com,Beauty,Perfume,2,65.0,2023-04-10,18/02/2023,australia,Credit Card,555-0204
+1099,William  Adams,william.adams@email.com,Home & Kitchen,Kettle,3,22.5,27/02/2023,06/04/2023,canada,,555-0950
+1100,Chris Martin,chris.martin@email.com,Home & Kitchen,Toaster,4,25.99,03/22/2023,06/11/2023,Australia,Bank Transfer,555-0775
+1101,James Edwards,james.edwards@email.com,Toys,Puzzle,3,9.99,2023-02-18,03/05/2023,uk,Debit Card,555-0982
+1102,Ella Bell,ella.bell@email.com,Apparel,Winter Jacket,1,150.0,02/28/2023,01/06/2023,Australia,Credit Card,555-0238
+1103,Charlotte Lopez,charlotte.lopez@email.com,Apparel,T-Shirt,1,15.0,2023-04-18,06/05/2023,U.S.A.,Debit Card,555-0750
+1104,Ava Hill,ava.hill@email.com,Home & Kitchen,Kettle,5,22.5,2023-06-21,2023-06-21,USA,PayPal,555-0384
+1105,George Turner,george.turner@email.com,Apparel,T-Shirt,1,15.0,02/05/2023,09/06/2023,USA,PayPal,
+1106,George Smith,george.smith@email.com,  Electronics  ,Smartwatch,5,199.99,2023-06-06,06/25/2023,Australia,,555-0172
+1107,Daniel Lopez,daniel.lopez@email.com,Toys,Remote Car,1,29.99,2023-03-30,2023-13-06,canada,Bank Transfer,555-0271
+1108,Daniel Hall,daniel.hall@email.com,Books,Fiction Novel,5,12.5,2023-06-17,2023-05-23,United States,Bank Transfer,555-0386
+1109,,ERIC.MITCHELL@EMAIL.COM,Beauty,Lipstick,5,18.99,29/03/2023,16/03/2023,Canada,Bank Transfer,555-0193
+1110,,sofia.fisher@email.com,Electronics,Keyboard,4,,2023-04-26,2023-15-04,Germany,PayPal,
+1111,Adam Adams,adam.adams@email.com,Toys,Board Game,4,34.99,12/04/2023,02/04/2023,canada,Debit Card,555-0373
+1112,Mike Baker,MIKE.BAKER@EMAIL.COM,Beauty,  Shampoo  ,-1,11.5,30/01/2023,2023-06-20,uk,Debit Card,555-0581
+1113,William Brown,william.brown@email.com,Home & Kitchen,Blender,2,89.99,2023-04-02,05/24/2023,Germany,Debit Card,555-0109
+1114,John Davis,john.davis@email.com,Toys,Board Game,2,34.99,05/20/2023,2023-03-17,uk,Debit Card,555-0871
+1115,Kevin Wilson,kevin.wilson@email.com,Toys,Lego Set,2,49.99,2023-04-02,02/26/2023,DE,,555-0491
+1116,  Samantha Roberts  ,samantha.roberts@email.com,Electronics,Wireless Mouse,3,19.99,2023-03-04,2023-01-30,DE,Debit Card,555-0489
+1117,Brandon Martin,brandon.martin@email.com,Toys,Remote  Car,1,29.99,06/11/2023,01/27/2023,CA,Credit Card,
+1118,Chloe  Green,CHLOE.GREEN@EMAIL.COM,Apparel,T-Shirt,4,15.0,2023-03-22,2023-01-02,australia,Bank Transfer,555-0158
+1118,Chloe  Green,CHLOE.GREEN@EMAIL.COM,Apparel,T-Shirt,4,15.0,2023-03-22,2023-01-02,australia,Bank Transfer,555-0158
+1119,,SARAH.PARKER@EMAIL.COM,  Home & Kitchen  ,Kettle,4,22.5,06/12/2023,15/06/2023,germany,Credit Card,555-0853
+1120,Daniel Johnson,daniel.johnson@email.com,  Home & Kitchen  ,Coffee Maker,-1,65.0,07/06/2023,2023-05-26,Canada,Debit Card,555-0211
+1121,Sarah Davis,sarah.davis@email.com,Toys,Lego Set,2,49.99,07/06/2023,26/05/2023,australia,Bank Transfer,555-0749
+1122,Rachel Roberts,rachel.roberts@email.com,  Electronics  ,Bluetooth Speaker,1,45.5,20/02/2023,2023-01-20,CA,PayPal,555-0766
+1123,Samantha Reed,samantha.reed@email.com,Apparel,  Winter Jacket  ,5,150.0,2023-04-04,06/07/2023,United States,Bank Transfer,555-0985
+1124,Jason Carter,jason.carter@email.com,Home & Kitchen,Cutting Board,3,14.99,11/01/2023,12/06/2023,Australia,,555-0398
+1125,Kevin Nelson,kevin.nelson@email.com,Toys,Lego Set,-1,49.99,2023-02-28,02/08/2023,Australia,Bank Transfer,
+1126,Victoria Lee,victoria.lee@email.com,Home & Kitchen,Kettle,-1,,01/15/2023,2023-04-14,Germany,,555-0334
+1127,Justin Young,justin.young@email.com,Home & Kitchen,Kettle,3,22.5,01/18/2023,01/05/2023,DE,Credit Card,555-0726
+1128,Eric White,ERIC.WHITE@EMAIL.COM,Beauty,Perfume,-1,65.0,04/20/2023,08/04/2023,US,Bank Transfer,555-0125
+1128,Eric White,ERIC.WHITE@EMAIL.COM,Beauty,Perfume,-1,65.0,04/20/2023,08/04/2023,US,Bank Transfer,555-0125
+1129,David Fisher,david.fisher@email.com,Toys,Remote Car,1,29.99,22/02/2023,20/04/2023,AUS,Bank Transfer,555-0189
+1130,  George Campbell  ,GEORGE.CAMPBELL@EMAIL.COM,Books,Cookbook,1,22.0,2023-02-11,2023-03-28,AUS,Credit Card,555-0701
+1131,Nathan Edwards,nathan.edwards@email.com,Toys,  Action Figure  ,1,24.99,2023-15-07,13/05/2023,CA,Debit Card,555-0161
+1132,Jane Davis,jane.davis@email.com,  Home & Kitchen  ,Cutting Board,1,14.99,21/05/2023,30/05/2023,USA,,555-0401
+1133,Nina Perez,nina.perez@email.com,Toys,Remote Car,2,29.99,05/04/2023,2023-04-28,AUS,,
+1134,Eric Green,eric.green@email.com,Books,Biography,1,18.0,22/03/2023,02/16/2023,canada,Bank Transfer,555-0911
+1135,  Victoria Brown  ,victoria.brown@email.com,Books,Biography,3,18.0,05/06/2023,2023-03-13,germany,Credit Card,555-0146
+1136,George Perez,george.perez@email.com,Beauty,Shampoo,4,11.5,06/06/2023,2023-03-10,United Kingdom,PayPal,555-0716
+1137,Justin Carter,justin.carter@email.com,  Books  ,Self-Help Guide,2,16.5,01/03/2023,11/06/2023,canada,Bank Transfer,555-0576
+1138,Charlotte Parker,charlotte.parker@email.com,  Apparel  ,Summer Dress,1,45.0,06/05/2023,05/18/2023,uk,PayPal,555-0374
+1139,Chloe Evans,chloe.evans@email.com,Toys,,1,34.99,22/03/2023,2023-06-04,UK,PayPal,555-0389
+1140,Daniel Martin,daniel.martin@email.com,Home & Kitchen,Air  Fryer,4,120.0,2023-14-21,2023-01-22,United States,Debit Card,555-0352
+1141,Mike Wright,mike.wright@email.com,Apparel,Jeans,5,55.0,2023-06-01,2023-05-25,Germany,PayPal,555-0645
+1142,,,,,,,,,,,
+1142,Amelia Baker,amelia.baker@email.com,Books,Biography,1,18.0,2023-03-01,2023-05-24,uk,Debit Card,555-0151
+1143,  Samantha Wilson  ,samantha.wilson@email.com,Home & Kitchen,,1,89.99,2023-06-08,2023-13-18,United States,Credit Card,
+1144,Zoe Foster,,Books,Biography,5,18.0,01/21/2023,2023-01-19,U.S.A.,Credit Card,
+1145,Robert  Green,robert.green@email.com,Home & Kitchen,,4,65.0,2023-02-10,01/02/2023,United Kingdom,Debit Card,555-0102
+1146,Victoria Brown,victoria.brown@email.com,Toys,Board Game,1,34.99,2023-02-10,2023-06-10,usa,PayPal,
+1147,William Brown,william.brown@email.com,Electronics,  Smartwatch  ,5,199.99,05/06/2023,2023-03-24,DE,,555-0109
+1148,  Adam White  ,ADAM.WHITE@EMAIL.COM,Toys,Puzzle,3,9.99,2023-02-18,14/03/2023,germany,Credit Card,555-0837
+1149,Lily Doe,lily.doe@email.com,Toys,Remote Car,2,,2023-01-19,2023-05-06,CA,Debit Card,
+1150,Daniel Phillips,daniel.phillips@email.com,Beauty,Shampoo,-1,11.5,06/18/2023,2023-05-23,CA,,555-0981
+1151,Kevin  Baker,kevin.baker@email.com,  Toys  ,Action  Figure,3,24.99,03/24/2023,21/05/2023,AUS,PayPal,555-0522
+1152,Natalie Campbell,natalie.campbell@email.com,Apparel,Jeans,-1,55.0,2023-01-25,09/03/2023,Germany,,555-0395
+1153,  James Edwards  ,james.edwards@email.com,Beauty,Nail Polish,4,7.99,2023-03-31,2023-02-28,U.S.A.,Bank Transfer,555-0982
+1154,Sarah White,sarah.white@email.com,Home & Kitchen,Coffee Maker,2,65.0,2023-03-28,2023-05-21,Canada,,555-0256
+1155,Kevin Wilson,kevin.wilson@email.com,Beauty,Nail Polish,1,7.99,04/04/2023,2023-06-17,australia,Credit Card,
+1156,Emma Reed,emma.reed@email.com,Apparel,Running Shoes,3,60.0,2023-13-26,02/24/2023,U.S.A.,Credit Card,555-0787
+1157,Michael King,michael.king@email.com,  Books  ,Fiction Novel,1,12.5,18/06/2023,,uk,PayPal,
+1158,Chloe Cook,chloe.cook@email.com,Electronics,Wireless Mouse,2,19.99,2023-05-06,,United Kingdom,Credit Card,555-0384
+1159,Jane White,jane.white@email.com,Books,Cookbook,1,22.0,06/06/2023,20/04/2023,DE,PayPal,555-0998
+1160,Nathan Edwards,nathan.edwards@email.com,Toys,Puzzle,3,9.99,01/31/2023,08/01/2023,DE,,555-0161
+1161,Charlotte Phillips,charlotte.phillips@email.com,Home & Kitchen,Air Fryer,1,120.0,2023-05-09,2023-04-10,Australia,PayPal,555-0438
+1162,Ella  Bell,ella.bell@email.com,Beauty,Lipstick,5,18.99,2023-01-11,2023-05-27,australia,Credit Card,
+1163,Robert Clark,robert.clark@email.com,  Apparel  ,T-Shirt,1,15.0,06/26/2023,2023-01-24,Germany,Bank Transfer,
+1164,Chloe Cook,chloe.cook@email.com,Home & Kitchen,Kettle,1,22.5,2023-04-03,05/11/2023,AUS,Debit Card,555-0384
+1165,Andrew Nelson,andrew.nelson@email.com,Electronics,Bluetooth Speaker,2,,2023-04-28,2023-01-02,UK,Credit Card,
+1166,Justin  Patel,justin.patel@email.com,Electronics,Webcam,2,34.99,2023-01-28,03/14/2023,USA,Bank Transfer,
+1167,Lily Doe,lily.doe@email.com,Books,Comic Book,2,9.99,2023-01-28,30/06/2023,Germany,,555-0419
+1168,Eric  Perez,eric.perez@email.com,Electronics,Smartwatch,1,199.99,2023-04-17,2023-13-13,CA,Credit Card,555-0723
+1169,Victoria Walker,victoria.walker@email.com,Books,Self-Help Guide,1,16.5,2023-06-10,2023-03-27,Australia,Debit Card,
+1170,  Sofia Fisher  ,sofia.fisher@email.com,Books,Comic Book,1,9.99,2023-06-02,30/06/2023,Australia,Credit Card,555-0439
+1171,,sophia.moore@email.com,Books,Comic Book,1,9.99,15/05/2023,01/26/2023,AUS,Debit Card,555-0320
+1172,Nina King,nina.king@email.com,Beauty,Lipstick,1,18.99,23/02/2023,17/05/2023,uk,Debit Card,555-0370
+1173,Sofia Fisher,sofia.fisher@email.com,Toys,Board  Game,1,34.99,2023-01-13,04/11/2023,AUS,Bank Transfer,555-0439
+1174,Justin Mitchell,justin.mitchell@email.com,  Books  ,Fiction Novel,5,12.5,03/01/2023,08/03/2023,australia,PayPal,555-0548
+1175,Jane Adams,jane.adams@email.com,Electronics,Smartwatch,1,199.99,2023-05-17,06/08/2023,U.S.A.,Credit Card,555-0304
+1176,Jonathan Baker,jonathan.baker@email.com,Toys,Remote Car,5,29.99,15/02/2023,,United States,Credit Card,555-0619
+1177,Natalie Cook,NATALIE.COOK@EMAIL.COM,Books,,5,9.99,26/05/2023,2023-03-30,United Kingdom,,555-0664
+1178,Michael Wright,michael.wright@email.com,Home & Kitchen,  Coffee Maker  ,4,65.0,2023-04-08,05/02/2023,australia,Bank Transfer,555-0718
+1179,Chris Martin,chris.martin@email.com,Beauty,Perfume,5,65.0,06/09/2023,2023-04-26,germany,,555-0775
+1180,Natalie Campbell,natalie.campbell@email.com,Electronics,  Bluetooth Speaker  ,-1,45.5,2023-05-13,2023-03-04,United Kingdom,Bank Transfer,555-0395
+1181,Lisa  Nelson,LISA.NELSON@EMAIL.COM,  Apparel  ,Summer Dress,2,45.0,19/03/2023,2023-02-13,DE,Debit Card,555-0236
+1181,Lisa  Nelson,LISA.NELSON@EMAIL.COM,  Apparel  ,Summer Dress,2,45.0,19/03/2023,2023-02-13,DE,Debit Card,555-0236
+1182,Ryan Foster,ryan.foster@email.com,Toys,Puzzle,5,9.99,06/29/2023,09/01/2023,canada,,555-0294
+1183,  Zoe Smith  ,zoe.smith@email.com,Electronics,  Wireless Mouse  ,1,19.99,05/02/2023,02/05/2023,australia,,555-0665
+1184,Joshua Cook,,  Apparel  ,Summer Dress,2,45.0,2023-06-17,03/03/2023,U.S.A.,Bank Transfer,555-0404
+1185,Amelia Fisher,AMELIA.FISHER@EMAIL.COM,Electronics,  USB Cable  ,1,8.99,2023-02-25,06/04/2023,DE,Bank Transfer,555-0227
+1186,Andrew Cook,andrew.cook@email.com,Apparel,Summer Dress,1,45.0,2023-04-08,,UK,PayPal,555-0805
+1187,Chris Wright,chris.wright@email.com,Electronics,Wireless Mouse,1,19.99,2023-01-05,2023-01-10,United Kingdom,,555-0170
+1188,John Walker,john.walker@email.com,Books,Fiction Novel,-1,12.5,24/06/2023,2023-06-15,United Kingdom,Bank Transfer,555-0843
+1189,Lily Reed,lily.reed@email.com,Beauty,Perfume,2,65.0,06/01/2023,,Canada,Credit Card,555-0470
+1190,Eric  Parker,eric.parker@email.com,Toys,Puzzle,2,9.99,2023-05-06,01/12/2023,usa,Bank Transfer,555-0777
+1191,John Davis,john.davis@email.com,Books,  Biography  ,4,18.0,05/02/2023,01/12/2023,DE,,555-0871
+1192,Natalie Phillips,natalie.phillips@email.com,Electronics,Wireless Mouse,1,19.99,2023-04-17,13/06/2023,germany,Credit Card,555-0651
+1193,Sofia  Bell,sofia.bell@email.com,Toys,Action Figure,-1,24.99,06/18/2023,2023-02-08,AUS,Credit Card,555-0710
+1194,  Mia Parker  ,mia.parker@email.com,Toys,Lego Set,1,49.99,29/05/2023,03/25/2023,AUS,PayPal,555-0677
+1195,Adam Hill,adam.hill@email.com,Home & Kitchen,Coffee Maker,2,65.0,03/27/2023,03/13/2023,UK,,555-0793
+1196,Ella  Bell,ella.bell@email.com,Home & Kitchen,Cutting Board,5,14.99,04/20/2023,02/26/2023,UK,Credit Card,555-0238
+1197,  George Perez  ,george.perez@email.com,Beauty,Perfume,2,65.0,2023-15-15,2023-06-30,UK,Credit Card,555-0716
+1198,Ava  Clark,ava.clark@email.com,  Toys  ,Lego Set,2,49.99,06/06/2023,2023-03-27,uk,,555-0985
+1199,Hannah Davis,HANNAH.DAVIS@EMAIL.COM,Toys,Lego Set,5,49.99,02/23/2023,2023-05-09,DE,Credit Card,
+1200,Emily Walker,emily.walker@email.com,Home & Kitchen,Toaster,1,25.99,06/28/2023,2023-05-14,UK,,555-0627
+1201,Zoe  Foster,zoe.foster@email.com,Apparel,T-Shirt,-1,15.0,03/19/2023,03/08/2023,australia,PayPal,
+1202,  Jason Clark  ,jason.clark@email.com,Home & Kitchen,Coffee Maker,2,65.0,09/01/2023,04/25/2023,CA,,555-0669
+1203,Chris Turner,chris.turner@email.com,Toys,Puzzle,5,9.99,01/11/2023,2023-01-07,United States,Bank Transfer,555-0265
+1204,,adam.edwards@email.com,Home & Kitchen,Coffee Maker,3,65.0,20/06/2023,20/04/2023,Germany,Bank Transfer,555-0443
+1205,Jason  Allen,jason.allen@email.com,Beauty,Perfume,1,65.0,02/06/2023,15/05/2023,Germany,PayPal,555-0873
+1206,Zoe Moore,zoe.moore@email.com,  Toys  ,Action Figure,5,24.99,2023-01-07,2023-06-13,Australia,,555-0540
+1207,Chris Wright,CHRIS.WRIGHT@EMAIL.COM,Beauty,Perfume,1,65.0,03/08/2023,04/29/2023,Germany,Credit Card,555-0170
+1208,Kevin Baker,kevin.baker@email.com,Beauty,Lipstick,2,18.99,17/05/2023,,UK,,555-0522
+1209,Chloe Cook,chloe.cook@email.com,  Toys  ,Lego Set,4,49.99,2023-02-03,04/03/2023,USA,PayPal,555-0384
+1210,  Daniel Martin  ,DANIEL.MARTIN@EMAIL.COM,  Books  ,Fiction Novel,1,,01/11/2023,2023-05-12,australia,PayPal,
+1211,Zoe Martin,zoe.martin@email.com,Apparel,,3,55.0,06/06/2023,,DE,Credit Card,555-0394
+1212,George Clark,george.clark@email.com,Apparel,Hoodie,1,40.0,2023-04-01,2023-04-15,usa,Bank Transfer,555-0546
+1213,James Adams,james.adams@email.com,Home & Kitchen,Cutting Board,4,14.99,2023-01-18,2023-01-04,Australia,Debit Card,555-0378
+1214,Hannah Brown,hannah.brown@email.com,Electronics,Bluetooth Speaker,4,45.5,29/05/2023,13/04/2023,uk,Credit Card,555-0566
+1215,Jonathan Hall,jonathan.hall@email.com,Home & Kitchen,Coffee Maker,3,65.0,2023-01-25,2023-05-07,DE,Bank Transfer,555-0204
+1216,Matthew Davis,matthew.davis@email.com,Electronics,Bluetooth Speaker,-1,45.5,2023-02-12,2023-04-10,uk,Bank Transfer,555-0665
+1217,Adam  Adams,adam.adams@email.com,Electronics,Wireless Mouse,1,19.99,2023-05-30,2023-04-08,United Kingdom,PayPal,
+1218,Amelia Roberts,amelia.roberts@email.com,Toys,Remote Car,4,29.99,06/01/2023,2023-05-27,AUS,Credit Card,555-0672
+1219,  George Wilson  ,george.wilson@email.com,Apparel,Jeans,4,55.0,2023-01-24,2023-05-26,DE,,555-0489
+1220,  George Cook  ,george.cook@email.com,Beauty,Nail Polish,1,7.99,30/04/2023,2023-06-07,CA,Credit Card,555-0703
+1221,Charlotte Clark,charlotte.clark@email.com,Beauty,  Shampoo  ,2,11.5,2023-03-03,,canada,Debit Card,555-0145
+1222,David Green,david.green@email.com,Books,Fiction Novel,1,12.5,04/06/2023,15/04/2023,U.S.A.,,555-0437
+1223,  Jonathan Green  ,jonathan.green@email.com,Apparel,Summer Dress,4,45.0,02/25/2023,2023-03-12,canada,PayPal,555-0652
+1224,Sophia  Smith,sophia.smith@email.com,Beauty,Nail Polish,1,7.99,2023-03-06,2023-04-03,usa,PayPal,555-0877
+1225,Ryan Carter,ryan.carter@email.com,Beauty,,1,65.0,2023-05-01,2023-04-19,United States,Credit Card,555-0349
+1226,Amanda Campbell,amanda.campbell@email.com,Home & Kitchen,Blender,4,89.99,2023-05-28,06/16/2023,United Kingdom,Bank Transfer,555-0411
+1227,Nina Wright,nina.wright@email.com,Home  & Kitchen,Blender,1,89.99,2023-02-28,06/29/2023,DE,Bank Transfer,
+1228,Ella Roberts,ella.roberts@email.com,Apparel,Hoodie,5,40.0,06/03/2023,06/23/2023,Australia,PayPal,555-0108
+1229,Daniel Nelson,DANIEL.NELSON@EMAIL.COM,Beauty,Perfume,4,65.0,2023-01-25,01/05/2023,UK,,
+1230,Daniel Hill,daniel.hill@email.com,Apparel,T-Shirt,1,15.0,06/02/2023,,germany,Debit Card,555-0435
+1231,Amelia  Baker,amelia.baker@email.com,Home & Kitchen,Cutting Board,5,14.99,02/28/2023,2023-06-30,Canada,Credit Card,555-0151
+1232,Joshua Mitchell,,Toys,Action Figure,2,24.99,05/27/2023,,US,Debit Card,
+1233,,nina.king@email.com,  Books  ,Self-Help Guide,2,16.5,2023-01-12,05/26/2023,U.S.A.,Bank Transfer,555-0370
+1234,Tom  Moore,tom.moore@email.com,Electronics,Wireless  Mouse,2,19.99,06/15/2023,21/04/2023,australia,Bank Transfer,555-0125
+1235,Joshua Edwards,JOSHUA.EDWARDS@EMAIL.COM,Electronics,Wireless  Mouse,-1,19.99,02/27/2023,2023-06-15,AUS,Credit Card,555-0934
+1236,,samantha.wilson@email.com,Electronics,Smartwatch,2,199.99,2023-05-09,02/15/2023,Germany,Debit Card,555-0897
+1237,Ella Wilson,ella.wilson@email.com,Electronics,Webcam,2,34.99,2023-13-17,,United States,Bank Transfer,555-0162
+1238,Tom Fisher,tom.fisher@email.com,Electronics,  Keyboard  ,1,39.99,2023-02-23,04/22/2023,Canada,Bank Transfer,555-0559
+1239,  Emily Walker  ,emily.walker@email.com,Electronics,Laptop Stand,1,29.99,07/05/2023,2023-05-12,australia,Debit Card,555-0627
+1240,Adam Reed,adam.reed@email.com,Home & Kitchen,Coffee Maker,3,65.0,31/05/2023,2023-06-18,Germany,Debit Card,555-0933
+1241,,ryan.adams@email.com,Home & Kitchen,  Air Fryer  ,5,120.0,03/19/2023,,australia,Credit Card,555-0903
+1242,Emily Clark,EMILY.CLARK@EMAIL.COM,Home & Kitchen,Coffee Maker,2,65.0,23/05/2023,2023-05-12,UK,Credit Card,555-0561
+1243,Grace Carter,grace.carter@email.com,Apparel,Winter Jacket,2,150.0,01/26/2023,2023-02-05,germany,Debit Card,555-0318
+1244,Victoria Patel,victoria.patel@email.com,Books,  Cookbook  ,1,22.0,28/04/2023,2023-01-03,australia,,555-0177
+1245,Emily Evans,emily.evans@email.com,  Toys  ,Action Figure,3,24.99,05/16/2023,2023-02-22,U.S.A.,PayPal,555-0140
+1246,Jane Edwards,jane.edwards@email.com,Toys,  Action Figure  ,-1,24.99,08/01/2023,2023-04-19,Canada,Debit Card,555-0256
+1247,Hannah Hill,hannah.hill@email.com,Beauty,Nail Polish,2,7.99,05/27/2023,2023-03-05,uk,Bank Transfer,
+1248,William Adams,william.adams@email.com,Toys,Board Game,2,34.99,2023-06-26,02/11/2023,australia,Credit Card,555-0950
+1249,Nina Wright,nina.wright@email.com,Apparel,  Running Shoes  ,-1,60.0,06/04/2023,,United Kingdom,,555-0916
+1250,Daniel  Hall,daniel.hall@email.com,Apparel,  Jeans  ,5,55.0,06/05/2023,2023-04-28,australia,Bank Transfer,555-0386
+1251,  Jane Clark  ,jane.clark@email.com,Electronics,USB Cable,2,8.99,01/22/2023,01/14/2023,US,,555-0690
+1252,  Mike Adams  ,MIKE.ADAMS@EMAIL.COM,Toys,Lego Set,5,49.99,04/22/2023,2023-03-23,U.S.A.,,555-0586
+1253,Scott Moore,scott.moore@email.com,Books,Fiction Novel,3,12.5,2023-04-07,06/02/2023,United Kingdom,Debit Card,555-0658
+1254,Victoria Walker,VICTORIA.WALKER@EMAIL.COM,Toys,Puzzle,2,9.99,06/12/2023,05/19/2023,Australia,Bank Transfer,555-0621
+1255,Jason Perez,jason.perez@email.com,Beauty,Shampoo,-1,11.5,2023-05-17,02/01/2023,CA,Debit Card,555-0218
+1256,Andrew Hill,ANDREW.HILL@EMAIL.COM,Toys,Action Figure,1,24.99,2023-13-01,2023-04-16,CA,,555-0888
+1257,Mia Clark,mia.clark@email.com,Electronics,Wireless Mouse,5,19.99,01/03/2023,24/06/2023,canada,Credit Card,
+1258,Nina Hall,nina.hall@email.com,Toys,Remote Car,5,29.99,05/25/2023,01/17/2023,CA,,555-0308
+1258,Nina Hall,nina.hall@email.com,Toys,Remote Car,5,29.99,05/25/2023,01/17/2023,CA,,555-0308
+1259,Victoria Walker,victoria.walker@email.com,Beauty,Face Cream,3,27.0,2023-02-01,01/12/2023,australia,Credit Card,555-0819
+1260,Eric Phillips,ERIC.PHILLIPS@EMAIL.COM,Beauty,Face Cream,1,27.0,10/06/2023,05/02/2023,US,Credit Card,555-0324
+1261,  Scott Young  ,scott.young@email.com,Electronics,,1,39.99,2023-03-19,2023-05-24,Australia,Bank Transfer,555-0816
+1262,Daniel Phillips,daniel.phillips@email.com,Apparel,Hoodie,1,40.0,2023-02-19,01/18/2023,uk,,555-0981
+1263,Charlotte  Lopez,charlotte.lopez@email.com,Home & Kitchen,Air Fryer,5,120.0,2023-04-05,2023-02-07,United Kingdom,Bank Transfer,555-0170
+1264,Robert Clark,robert.clark@email.com,Toys,Action Figure,4,24.99,2023-01-11,,United States,Credit Card,555-0459
+1265,Jonathan Baker,,Home & Kitchen,,5,25.99,2023-01-12,26/02/2023,germany,PayPal,555-0619
+1266,Matthew Smith,matthew.smith@email.com,Apparel,T-Shirt,2,15.0,2023-02-13,,uk,,555-0499
+1267,Ella Lopez,ella.lopez@email.com,Apparel,Winter Jacket,1,150.0,2023-05-11,2023-05-01,UK,Bank Transfer,555-0548
+1268,Jonathan Adams,jonathan.adams@email.com,Beauty,Face Cream,2,27.0,2023-03-02,04/07/2023,canada,Bank Transfer,555-0807
+1269,  Chris Turner  ,CHRIS.TURNER@EMAIL.COM,Books,Fiction Novel,1,12.5,20/01/2023,2023-05-09,uk,Debit Card,
+1270,Olivia Green,olivia.green@email.com,Beauty,Nail Polish,2,,2023-03-30,2023-06-17,United Kingdom,Bank Transfer,555-0418
+1271,Brian Perez,brian.perez@email.com,Beauty,  Perfume  ,2,65.0,04/06/2023,2023-01-03,Germany,Credit Card,555-0536
+1272,Jane Patel,jane.patel@email.com,Toys,Remote Car,4,29.99,2023-01-17,2023-05-26,canada,PayPal,555-0508
+1273,Eric Green,eric.green@email.com,Apparel,Jeans,1,55.0,2023-02-10,2023-01-18,australia,Bank Transfer,555-0646
+1273,Eric Green,eric.green@email.com,Apparel,Jeans,1,55.0,2023-02-10,2023-01-18,australia,Bank Transfer,555-0646
+1274,Eric Phillips,eric.phillips@email.com,Books,Comic Book,2,9.99,2023-04-28,2023-03-15,germany,PayPal,555-0324
+1275,Adam Scott,adam.scott@email.com,Home & Kitchen,Air  Fryer,2,120.0,2023-06-20,2023-02-25,germany,Credit Card,
+1276,James King,JAMES.KING@EMAIL.COM,Apparel,  Hoodie  ,4,40.0,03/01/2023,2023-03-25,Australia,Credit Card,
+1277,Grace King,grace.king@email.com,Electronics,Webcam,1,34.99,04/02/2023,,canada,Credit Card,555-0652
+1278,John Davis,john.davis@email.com,Home & Kitchen,Toaster,2,25.99,2023-01-08,2023-06-21,United States,PayPal,555-0871
+1279,  Rachel Brown  ,rachel.brown@email.com,Home & Kitchen,Blender,3,89.99,2023-13-17,17/01/2023,United States,,
+1280,Ava Baker,ava.baker@email.com,Beauty,Perfume,1,65.0,2023-05-04,2023-05-30,uk,,
+1281,John Davis,john.davis@email.com,  Home & Kitchen  ,Coffee Maker,2,65.0,2023-06-03,13/03/2023,CA,,
+1282,Amanda  Brown,amanda.brown@email.com,Beauty,Shampoo,4,11.5,2023-06-11,2023-02-19,canada,PayPal,555-0161
+1283,Charlotte  Clark,charlotte.clark@email.com,Toys,Board Game,2,34.99,2023-04-03,2023-04-19,Australia,Debit Card,555-0145
+1284,Emily Clark,emily.clark@email.com,Toys,Board Game,1,34.99,2023-15-09,2023-04-06,Australia,,
+1285,Matthew Patel,matthew.patel@email.com,Beauty,Lipstick,-1,18.99,2023-01-15,2023-03-04,uk,PayPal,
+1286,Lily Evans,LILY.EVANS@EMAIL.COM,Books,Comic Book,1,9.99,2023-02-12,2023-05-17,canada,Bank Transfer,555-0770
+1286,Lily Evans,LILY.EVANS@EMAIL.COM,Books,Comic Book,1,9.99,2023-02-12,2023-05-17,canada,Bank Transfer,555-0770
+1287,Amelia Baker,amelia.baker@email.com,Electronics,Wireless Mouse,1,19.99,17/04/2023,04/06/2023,AUS,Bank Transfer,555-0151
+1288,  Robert Reed  ,robert.reed@email.com,  Home & Kitchen  ,  Blender  ,2,89.99,2023-13-17,2023-14-22,U.S.A.,,555-0603
+1289,  Mia Parker  ,mia.parker@email.com,Books,,4,18.0,03/03/2023,15/01/2023,United Kingdom,Credit Card,555-0677
+1290,Adam Young,adam.young@email.com,Apparel,T-Shirt,5,15.0,2023-14-13,2023-03-25,Canada,Bank Transfer,555-0568
+1291,Jason Evans,JASON.EVANS@EMAIL.COM,Toys,Remote Car,1,29.99,2023-06-22,2023-01-30,U.S.A.,Debit Card,555-0865
+1292,Mike Scott,mike.scott@email.com,Electronics,Webcam,1,34.99,27/06/2023,2023-06-03,Australia,Credit Card,
+1293,David Adams,david.adams@email.com,Beauty,Face Cream,3,27.0,2023-05-28,2023-02-18,United Kingdom,PayPal,555-0296
+1294,Tom Bell,tom.bell@email.com,Books,Cookbook,2,22.0,23/03/2023,2023-03-12,US,Credit Card,555-0217
+1295,Jonathan Phillips,jonathan.phillips@email.com,  Books  ,Biography,1,18.0,2023-03-28,2023-04-11,germany,Credit Card,555-0137
+1296,Robert Johnson,robert.johnson@email.com,Toys,  Puzzle  ,5,9.99,02/23/2023,2023-06-16,UK,Debit Card,555-0980
+1297,Adam White,adam.white@email.com,Beauty,Lipstick,4,18.99,2023-01-09,06/26/2023,Australia,Credit Card,
+1298,  Jane Adams  ,jane.adams@email.com,Home & Kitchen,,5,89.99,2023-02-16,22/04/2023,US,,555-0304
+1299,Eric Phillips,eric.phillips@email.com,Toys,Remote Car,-1,29.99,2023-06-18,2023-02-16,usa,Debit Card,555-0324
+1300,Hannah Wilson,HANNAH.WILSON@EMAIL.COM,Electronics,Bluetooth Speaker,2,,2023-06-18,22/03/2023,germany,,555-0881
+1301,Ella Mitchell,ella.mitchell@email.com,Toys,Action Figure,2,24.99,2023-04-27,06/27/2023,canada,PayPal,555-0505
+1302,Lisa  Fisher,lisa.fisher@email.com,Home & Kitchen,Blender,2,89.99,2023-04-15,27/03/2023,US,,555-0880
+1303,  Emily Evans  ,emily.evans@email.com,Toys,  Action Figure  ,-1,24.99,13/02/2023,2023-03-30,USA,Debit Card,555-0140
+1304,George Campbell,george.campbell@email.com,  Books  ,  Cookbook  ,5,22.0,15/03/2023,28/02/2023,AUS,,
+1305,Daniel Hill,daniel.hill@email.com,Electronics,Smartwatch,-1,199.99,2023-05-08,2023-01-02,canada,,555-0435
+1306,Emily  Mitchell,emily.mitchell@email.com,Toys,Action Figure,1,24.99,2023-04-06,2023-05-19,Australia,Bank Transfer,555-0935
+1307,David Fisher,david.fisher@email.com,Toys,Board Game,3,34.99,03/31/2023,,USA,Debit Card,555-0189
+1308,,adam.phillips@email.com,Electronics,Smartwatch,5,199.99,2023-04-22,2023-02-20,uk,Debit Card,
+1309,Justin Scott,justin.scott@email.com,Beauty,Shampoo,3,11.5,04/10/2023,01/06/2023,AUS,Bank Transfer,555-0763
+1310,Adam Young,adam.young@email.com,Apparel,  Running Shoes  ,2,60.0,04/20/2023,01/27/2023,CA,PayPal,
+1311,Isabella Johnson,ISABELLA.JOHNSON@EMAIL.COM,  Beauty  ,Shampoo,2,11.5,2023-05-11,10/03/2023,Australia,,
+1312,Adam  White,adam.white@email.com,Apparel,Summer Dress,1,45.0,03/02/2023,31/05/2023,US,PayPal,555-0837
+1313,Andrew Mitchell,andrew.mitchell@email.com,Toys,,2,24.99,2023-02-09,06/03/2023,CA,,555-0208
+1314,Hannah Hill,hannah.hill@email.com,Electronics,Keyboard,2,39.99,2023-06-25,2023-04-09,australia,Debit Card,555-0444
+1315,Eric Perez,ERIC.PEREZ@EMAIL.COM,Home & Kitchen,Air Fryer,1,120.0,06/13/2023,04/02/2023,UK,,555-0723
+1316,Victoria Bell,victoria.bell@email.com,Apparel,Running Shoes,1,60.0,03/13/2023,,CA,PayPal,555-0674
+1317,Andrew Mitchell,,Beauty,Perfume,1,65.0,2023-02-07,02/17/2023,australia,Credit Card,555-0668
+1318,Hannah Brown,hannah.brown@email.com,  Electronics  ,Webcam,-1,34.99,2023-01-26,2023-01-04,US,Credit Card,555-0566
+1319,James Adams,,Home & Kitchen,Toaster,3,25.99,20/05/2023,2023-01-12,Canada,Bank Transfer,555-0378
+1320,Amelia Baker,amelia.baker@email.com,Home & Kitchen,Blender,2,89.99,20/01/2023,2023-01-22,United Kingdom,Bank Transfer,555-0151
+1321,Chloe Cook,CHLOE.COOK@EMAIL.COM,Electronics,Keyboard,1,39.99,07/02/2023,2023-05-03,CA,,555-0384
+1322,  Lily Bell  ,LILY.BELL@EMAIL.COM,Home & Kitchen,  Coffee Maker  ,4,65.0,05/07/2023,04/18/2023,DE,Debit Card,555-0412
+1323,Ryan Phillips,RYAN.PHILLIPS@EMAIL.COM,Apparel,T-Shirt,1,15.0,03/04/2023,,germany,,555-0269
+1323,Ryan Phillips,RYAN.PHILLIPS@EMAIL.COM,Apparel,T-Shirt,1,15.0,03/04/2023,,germany,,555-0269
+1324,Daniel Martin,,Home  & Kitchen,Blender,1,89.99,2023-02-16,28/06/2023,Australia,PayPal,
+1325,Andrew Foster,andrew.foster@email.com,  Toys  ,Action Figure,-1,24.99,10/02/2023,02/02/2023,canada,Bank Transfer,555-0438
+1326,,jason.edwards@email.com,Books,  Cookbook  ,2,22.0,2023-14-04,2023-01-28,U.S.A.,,555-0331
+1327,  James Davis  ,james.davis@email.com,Electronics,Laptop Stand,1,29.99,2023-03-14,11/04/2023,U.S.A.,,555-0975
+1327,  James Davis  ,james.davis@email.com,Electronics,Laptop Stand,1,29.99,2023-03-14,11/04/2023,U.S.A.,,555-0975
+1328,Justin Scott,JUSTIN.SCOTT@EMAIL.COM,Books,Fiction Novel,1,12.5,06/24/2023,09/05/2023,Canada,PayPal,555-0763
+1329,  Jane Phillips  ,jane.phillips@email.com,Home & Kitchen,Toaster,-1,25.99,2023-01-25,2023-02-11,United States,PayPal,555-0303
+1330,Adam White,adam.white@email.com,Apparel,,4,15.0,04/04/2023,2023-05-10,canada,Credit Card,555-0837
+1331,Nathan Allen,nathan.allen@email.com,Home & Kitchen,  Coffee Maker  ,5,65.0,2023-04-30,2023-01-28,United Kingdom,PayPal,555-0317
+1332,  Jane Mitchell  ,jane.mitchell@email.com,Electronics,USB Cable,4,8.99,05/02/2023,2023-06-25,United Kingdom,Debit Card,
+1333,Brian Perez,brian.perez@email.com,Apparel,Summer Dress,1,45.0,05/02/2023,2023-06-27,australia,Debit Card,
+1334,Jonathan Foster,jonathan.foster@email.com,Apparel,Running Shoes,4,60.0,2023-02-02,01/10/2023,United States,Debit Card,
+1335,Samantha Roberts,samantha.roberts@email.com,Beauty,Perfume,5,65.0,2023-05-19,01/30/2023,United Kingdom,Credit Card,555-0100
+1336,Samantha Roberts,samantha.roberts@email.com,Electronics,USB Cable,4,8.99,2023-01-26,20/06/2023,DE,Bank Transfer,
+1337,Sarah Davis,sarah.davis@email.com,Apparel,Hoodie,2,40.0,2023-03-03,2023-01-04,AUS,Bank Transfer,555-0749
+1338,Jane White,jane.white@email.com,Beauty,Perfume,1,65.0,2023-02-10,2023-02-02,uk,,
+1339,Daniel Martin,daniel.martin@email.com,  Toys  ,Board  Game,1,34.99,12/06/2023,26/02/2023,canada,,555-0352
+1340,Jonathan Green,jonathan.green@email.com,Electronics,Bluetooth Speaker,2,45.5,2023-01-20,2023-02-23,Canada,Debit Card,
+1341,Scott Baker,scott.baker@email.com,Electronics,  Wireless Mouse  ,3,19.99,2023-06-03,02/01/2023,AUS,PayPal,555-0296
+1342,Brian Allen,brian.allen@email.com,Beauty,Nail Polish,2,7.99,2023-05-12,20/02/2023,australia,Debit Card,555-0546
+1343,Jane Mitchell,jane.mitchell@email.com,Apparel,Summer  Dress,1,45.0,2023-03-06,15/06/2023,US,Credit Card,555-0971
+1344,Adam Adams,adam.adams@email.com,  Home & Kitchen  ,  Cutting Board  ,1,14.99,05/15/2023,2023-06-05,Germany,Debit Card,555-0373
+1345,  Tom Nelson  ,TOM.NELSON@EMAIL.COM,  Toys  ,Board Game,2,34.99,2023-06-14,2023-04-14,UK,Debit Card,555-0458
+1346,Chloe Evans,chloe.evans@email.com,Electronics,Smartwatch,2,199.99,2023-06-14,2023-01-27,australia,,555-0389
+1347,Chris Wright,chris.wright@email.com,Electronics,Wireless Mouse,1,19.99,2023-03-26,2023-02-05,U.S.A.,Bank Transfer,555-0170
+1348,Lily Carter,lily.carter@email.com,Electronics,Laptop Stand,2,29.99,03/04/2023,,uk,Debit Card,555-0614
+1349,Olivia Scott,olivia.scott@email.com,Toys,Lego  Set,1,49.99,04/26/2023,2023-03-13,United Kingdom,,555-0165
+1350,Lily Reed,lily.reed@email.com,Apparel,T-Shirt,2,15.0,11/05/2023,2023-01-26,germany,Credit Card,555-0470
+1351,Ella Roberts,ella.roberts@email.com,  Home & Kitchen  ,Blender,-1,89.99,2023-06-29,27/06/2023,CA,Debit Card,555-0108
+1352,Tom Bell,TOM.BELL@EMAIL.COM,Electronics,,1,45.5,2023-01-04,,Australia,PayPal,555-0217
+1353,Tom Bell,,Apparel,Winter Jacket,-1,150.0,26/01/2023,06/05/2023,Canada,,555-0217
+1354,Sofia Lee,sofia.lee@email.com,Electronics,Bluetooth Speaker,4,45.5,2023-05-08,21/04/2023,canada,PayPal,555-0255
+1355,Emily Walker,emily.walker@email.com,Toys,Board Game,2,34.99,14/05/2023,27/04/2023,US,Debit Card,
+1356,Lily Lopez,lily.lopez@email.com,Electronics,Wireless Mouse,5,19.99,2023-06-19,03/14/2023,australia,Bank Transfer,555-0584
+1357,  Olivia Lopez  ,olivia.lopez@email.com,Apparel,Jeans,2,55.0,03/24/2023,2023-02-04,AUS,Bank Transfer,555-0391
+1358,Justin Patel,justin.patel@email.com,  Books  ,Biography,4,18.0,2023-01-08,05/02/2023,australia,Bank Transfer,555-0472
+1359,Michael King,michael.king@email.com,Electronics,Wireless Mouse,2,19.99,2023-06-02,26/06/2023,U.S.A.,PayPal,555-0786
+1360,  David Fisher  ,david.fisher@email.com,Books,Comic Book,2,9.99,2023-06-04,2023-15-27,usa,Bank Transfer,555-0189
+1361,Robert Reed,ROBERT.REED@EMAIL.COM,Electronics,,1,45.5,05/11/2023,2023-06-20,Canada,Bank Transfer,
+1362,Amelia  Fisher,amelia.fisher@email.com,Beauty,Nail Polish,5,,2023-04-30,04/02/2023,UK,Debit Card,555-0227
+1363,  Hannah Fisher  ,,Books,Self-Help Guide,1,16.5,15/05/2023,29/05/2023,DE,Debit Card,555-0127
+1364,Samantha Reed,samantha.reed@email.com,Home & Kitchen,Blender,1,89.99,2023-01-17,2023-01-19,australia,Bank Transfer,555-0985
+1365,Daniel Adams,daniel.adams@email.com,Toys,Puzzle,1,9.99,01/09/2023,2023-04-15,usa,PayPal,555-0960
+1366,Sophia Brown,SOPHIA.BROWN@EMAIL.COM,Toys,Lego Set,1,49.99,2023-01-31,2023-03-26,UK,,555-0316
+1367,Justin Mitchell,justin.mitchell@email.com,Electronics,USB Cable,5,8.99,2023-01-08,2023-03-27,uk,Credit Card,555-0548
+1368,Sarah Patel,,  Toys  ,Lego Set,-1,49.99,2023-01-11,16/06/2023,canada,Bank Transfer,555-0630
+1369,  Isabella Green  ,isabella.green@email.com,Books,Self-Help Guide,1,16.5,2023-02-05,05/04/2023,AUS,Credit Card,555-0479
+1370,  Eric Green  ,eric.green@email.com,Home & Kitchen,Coffee Maker,1,65.0,06/04/2023,2023-04-12,United Kingdom,Debit Card,555-0646
+1371,Lily Bell,lily.bell@email.com,Home & Kitchen,Cutting Board,2,14.99,2023-01-27,2023-06-09,DE,Bank Transfer,555-0412
+1372,,jonathan.foster@email.com,Electronics,Laptop Stand,2,29.99,16/01/2023,2023-01-05,UK,Credit Card,555-0358
+1373,Kevin Cook,kevin.cook@email.com,Toys,Puzzle,1,9.99,2023-04-20,23/06/2023,germany,Credit Card,555-0953
+1374,Adam Young,adam.young@email.com,Toys,Action Figure,3,24.99,12/03/2023,2023-06-17,US,PayPal,555-0568
+1375,Brian Parker,brian.parker@email.com,Toys,Action Figure,1,24.99,2023-03-08,2023-02-07,United Kingdom,Credit Card,555-0878
+1376,  Ryan Wright  ,ryan.wright@email.com,  Electronics  ,USB Cable,2,8.99,2023-04-24,25/03/2023,US,Debit Card,555-0518
+1377,Victoria Lee,victoria.lee@email.com,Apparel,Running Shoes,2,60.0,01/28/2023,11/05/2023,Germany,,555-0334
+1378,Jonathan Green,JONATHAN.GREEN@EMAIL.COM,Toys,Lego Set,5,49.99,23/03/2023,04/03/2023,germany,,
+1379,Brandon Davis,BRANDON.DAVIS@EMAIL.COM,Books,Self-Help Guide,2,16.5,2023-03-04,05/06/2023,CA,PayPal,
+1380,Andrew Fisher,ANDREW.FISHER@EMAIL.COM,Beauty,Face Cream,1,27.0,06/26/2023,2023-05-16,Australia,Credit Card,
+1381,,mia.adams@email.com,Beauty,Perfume,4,65.0,02/04/2023,2023-05-11,AUS,Credit Card,555-0251
+1382,Daniel Lopez,daniel.lopez@email.com,Toys,Remote Car,-1,29.99,2023-03-24,2023-02-06,australia,Bank Transfer,555-0271
+1383,Chris Wright,chris.wright@email.com,Toys,Lego Set,2,49.99,2023-13-22,2023-13-19,Canada,Credit Card,555-0170
+1384,Chris Martin,chris.martin@email.com,Apparel,Hoodie,1,40.0,20/01/2023,2023-04-27,usa,Credit Card,555-0775
+1385,Sarah Parker,sarah.parker@email.com,Beauty,Shampoo,2,11.5,08/05/2023,2023-13-23,Australia,PayPal,555-0853
+1386,Jason Carter,jason.carter@email.com,Books,Self-Help Guide,4,16.5,2023-03-17,2023-03-15,germany,Bank Transfer,555-0398
+1387,Adam Phillips,ADAM.PHILLIPS@EMAIL.COM,Toys,Puzzle,4,9.99,22/06/2023,2023-04-19,United Kingdom,Credit Card,555-0406
+1388,Lisa Fisher,lisa.fisher@email.com,Toys,Lego  Set,1,49.99,2023-04-01,04/03/2023,U.S.A.,Credit Card,555-0880
+1389,Mia  Parker,mia.parker@email.com,Electronics,,2,45.5,06/26/2023,2023-04-07,CA,,555-0677
+1390,Emily Walker,emily.walker@email.com,Home & Kitchen,Cutting Board,2,14.99,06/01/2023,2023-03-09,AUS,Debit Card,555-0627
+1391,John Roberts,john.roberts@email.com,Electronics,Smartwatch,2,199.99,28/01/2023,2023-01-22,AUS,Bank Transfer,555-0295
+1392,Chloe Cook,CHLOE.COOK@EMAIL.COM,Electronics,Laptop Stand,4,29.99,2023-02-23,06/16/2023,uk,Credit Card,
+1393,James Edwards,james.edwards@email.com,Books,Self-Help Guide,1,16.5,2023-02-05,22/04/2023,germany,Debit Card,555-0982
+1394,  Jane Patel  ,JANE.PATEL@EMAIL.COM,Beauty,Shampoo,1,11.5,2023-03-23,02/01/2023,Australia,Debit Card,555-0508
+1395,Joshua Edwards,joshua.edwards@email.com,Toys,Action Figure,3,24.99,05/24/2023,25/02/2023,australia,,555-0934
+1396,Rachel Brown,rachel.brown@email.com,Home & Kitchen,Blender,1,89.99,2023-03-24,,Australia,Debit Card,555-0709
+1397,Lisa Fisher,lisa.fisher@email.com,Home & Kitchen,Air Fryer,2,120.0,2023-04-24,2023-01-31,AUS,Debit Card,
+1398,Joshua  Brown,joshua.brown@email.com,Apparel,Jeans,2,,25/01/2023,04/01/2023,United Kingdom,,555-0830
+1399,  Jason Edwards  ,jason.edwards@email.com,Toys,  Lego Set  ,1,49.99,02/09/2023,2023-04-18,DE,Debit Card,555-0331
+1400,David Green,david.green@email.com,Apparel,  Jeans  ,1,55.0,2023-06-20,05/09/2023,australia,Debit Card,555-0437
+1401,Mia  Clark,mia.clark@email.com,Electronics,USB Cable,5,8.99,01/23/2023,01/06/2023,usa,PayPal,555-0612
+1402,Nina Hall,nina.hall@email.com,Home & Kitchen,Cutting Board,3,14.99,02/21/2023,23/04/2023,canada,,555-0308
+1403,Justin Scott,justin.scott@email.com,Apparel,Winter Jacket,3,150.0,2023-03-10,2023-02-25,DE,Credit Card,555-0763
+1404,,,,,,,,,,,
+1404,Lisa Nelson,lisa.nelson@email.com,Books,Biography,3,18.0,02/04/2023,2023-01-06,usa,PayPal,555-0236
+1405,Lisa Nelson,LISA.NELSON@EMAIL.COM,  Books  ,Biography,4,18.0,12/02/2023,05/15/2023,CA,Bank Transfer,
+1405,Lisa Nelson,LISA.NELSON@EMAIL.COM,  Books  ,Biography,4,18.0,12/02/2023,05/15/2023,CA,Bank Transfer,
+1406,Ryan Adams,ryan.adams@email.com,Apparel,Summer  Dress,1,45.0,01/24/2023,2023-04-06,canada,PayPal,555-0903
+1407,Tom Nelson,TOM.NELSON@EMAIL.COM,Apparel,Hoodie,4,40.0,2023-03-30,01/07/2023,Germany,Credit Card,555-0458
+1408,Lily Bell,lily.bell@email.com,Home & Kitchen,Coffee Maker,1,65.0,2023-05-04,02/15/2023,AUS,,555-0412
+1409,Mike Scott,mike.scott@email.com,Books,  Self-Help Guide  ,1,16.5,2023-06-12,26/04/2023,uk,Credit Card,555-0395
+1410,Zoe Wilson,zoe.wilson@email.com,Toys,Remote Car,5,29.99,2023-01-11,13/01/2023,australia,Debit Card,555-0151
+1411,Ryan Foster,RYAN.FOSTER@EMAIL.COM,Electronics,USB Cable,1,8.99,2023-05-07,04/28/2023,CA,Credit Card,555-0294
+1412,Robert Campbell,robert.campbell@email.com,  Beauty  ,Lipstick,4,18.99,2023-03-07,01/30/2023,CA,Debit Card,555-0744
+1413,Mike Scott,mike.scott@email.com,Electronics,USB Cable,4,8.99,2023-01-02,06/18/2023,United Kingdom,Bank Transfer,555-0395
+1414,  Ryan Green  ,ryan.green@email.com,Books,Comic Book,1,9.99,04/24/2023,02/23/2023,United Kingdom,Debit Card,555-0774
+1415,Emma Hill,emma.hill@email.com,Electronics,Bluetooth Speaker,1,45.5,2023-04-17,05/06/2023,germany,Bank Transfer,555-0973
+1416,Michael Nelson,michael.nelson@email.com,Apparel,Summer Dress,3,45.0,2023-05-18,29/04/2023,uk,Bank Transfer,555-0377
+1417,  Emma Smith  ,emma.smith@email.com,Home & Kitchen,Air Fryer,-1,120.0,2023-04-15,2023-05-26,DE,PayPal,
+1418,Kevin Wilson,kevin.wilson@email.com,Home & Kitchen,  Toaster  ,1,25.99,2023-04-29,03/03/2023,CA,Credit Card,555-0491
+1419,Andrew  Fisher,andrew.fisher@email.com,Books,Fiction Novel,4,12.5,2023-06-05,16/01/2023,Germany,,555-0865
+1420,Samantha Wilson,samantha.wilson@email.com,Beauty,Lipstick,1,18.99,2023-03-09,2023-04-28,Australia,Credit Card,555-0897
+1421,Natalie Cook,natalie.cook@email.com,Apparel,Hoodie,1,40.0,23/04/2023,02/02/2023,United Kingdom,,555-0664
+1422,Daniel Johnson,daniel.johnson@email.com,Beauty,Shampoo,-1,11.5,05/05/2023,2023-13-04,United Kingdom,Credit Card,555-0211
+1423,Kevin Young,kevin.young@email.com,Home & Kitchen,Kettle,2,22.5,2023-06-10,2023-03-11,United States,Credit Card,555-0210
+1424,Grace Cook,grace.cook@email.com,Home  & Kitchen,Kettle,1,22.5,2023-03-19,2023-05-29,CA,Bank Transfer,555-0878
+1424,Grace Cook,grace.cook@email.com,Home  & Kitchen,Kettle,1,22.5,2023-03-19,2023-05-29,CA,Bank Transfer,555-0878
+1425,Brian Turner,brian.turner@email.com,Beauty,Perfume,2,65.0,01/01/2023,05/07/2023,germany,PayPal,555-0612
+1426,Andrew Fisher,andrew.fisher@email.com,Books,Cookbook,1,22.0,2023-03-19,06/13/2023,AUS,Debit Card,
+1427,Zoe Scott,zoe.scott@email.com,Toys,Puzzle,3,9.99,2023-06-02,2023-03-09,AUS,Bank Transfer,
+1428,Ryan Phillips,ryan.phillips@email.com,Books,Biography,1,18.0,19/06/2023,2023-03-24,Canada,,555-0269
+1429,Nina King,nina.king@email.com,Books,Self-Help Guide,2,16.5,2023-04-07,12/03/2023,DE,,
+1430,Victoria Walker,victoria.walker@email.com,Beauty,Lipstick,-1,18.99,01/06/2023,,uk,Debit Card,
+1431,Lisa Fisher,lisa.fisher@email.com,Beauty,  Face Cream  ,1,27.0,2023-04-12,2023-14-16,australia,Credit Card,555-0880
+1432,Olivia Martin,olivia.martin@email.com,Electronics,  USB Cable  ,5,8.99,2023-06-25,08/02/2023,Canada,Bank Transfer,
+1433,Chris  Wright,chris.wright@email.com,  Home & Kitchen  ,Cutting Board,3,14.99,04/01/2023,03/20/2023,CA,PayPal,555-0170
+1434,Tom Walker,TOM.WALKER@EMAIL.COM,Apparel,Running Shoes,1,60.0,2023-04-07,2023-02-23,Australia,PayPal,
+1435,Joshua Mitchell,joshua.mitchell@email.com,Apparel,T-Shirt,2,15.0,2023-04-03,2023-14-27,US,Bank Transfer,555-0224
+1435,Joshua Mitchell,joshua.mitchell@email.com,Apparel,T-Shirt,2,15.0,2023-04-03,2023-14-27,US,Bank Transfer,555-0224
+1436,Amelia Davis,amelia.davis@email.com,Beauty,Lipstick,1,18.99,2023-05-25,2023-06-27,Canada,PayPal,555-0422
+1437,Michael Wright,michael.wright@email.com,Books,Cookbook,2,22.0,2023-13-09,2023-05-01,United Kingdom,Credit Card,
+1438,Sofia Evans,SOFIA.EVANS@EMAIL.COM,Books,  Cookbook  ,1,22.0,02/02/2023,2023-06-07,australia,Bank Transfer,555-0924
+1439,William  Brown,william.brown@email.com,  Home & Kitchen  ,Kettle,2,22.5,01/06/2023,19/04/2023,AUS,Credit Card,555-0109
+1440,Jane Davis,jane.davis@email.com,Toys,Board Game,5,34.99,2023-05-28,09/06/2023,CA,Credit Card,555-0323
+1441,Eric Phillips,eric.phillips@email.com,Apparel,T-Shirt,1,15.0,2023-02-28,03/17/2023,Canada,PayPal,555-0324
+1442,Lily Doe,lily.doe@email.com,Toys,Puzzle,-1,9.99,05/19/2023,12/02/2023,germany,Credit Card,555-0419
+1443,Victoria White,victoria.white@email.com,Books,Self-Help Guide,5,16.5,20/01/2023,2023-02-23,UK,PayPal,555-0896
+1444,Sophia Walker,sophia.walker@email.com,Home & Kitchen,Coffee Maker,1,65.0,02/08/2023,2023-03-25,DE,Debit Card,555-0719
+1445,David Brown,david.brown@email.com,Electronics,Webcam,5,34.99,2023-06-27,2023-01-27,CA,Debit Card,555-0650
+1446,Sofia Lee,sofia.lee@email.com,Toys,Action Figure,4,24.99,2023-01-22,2023-03-04,United Kingdom,Credit Card,555-0255
+1447,Jason Nelson,jason.nelson@email.com,Toys,Lego Set,1,49.99,2023-05-29,11/01/2023,canada,PayPal,
+1448,Samantha Wilson,samantha.wilson@email.com,Electronics,Webcam,5,34.99,24/06/2023,2023-03-12,United Kingdom,PayPal,555-0897
+1449,George Lopez,george.lopez@email.com,Toys,,3,9.99,2023-06-13,2023-02-17,USA,PayPal,555-0283
+1450,William Adams,william.adams@email.com,Apparel,Jeans,-1,55.0,01/20/2023,2023-06-19,DE,Credit Card,555-0950
+1451,Nina Allen,nina.allen@email.com,Toys,Puzzle,2,,02/26/2023,2023-13-25,CA,,555-0344
+1452,  George Campbell  ,george.campbell@email.com,Apparel,Summer Dress,4,45.0,19/05/2023,03/24/2023,canada,Debit Card,555-0701
+1453,William Lee,william.lee@email.com,  Books  ,Biography,1,18.0,2023-06-01,2023-01-06,australia,Credit Card,555-0151
+1454,  Emily Mitchell  ,emily.mitchell@email.com,Books,Cookbook,5,22.0,2023-03-01,24/06/2023,United Kingdom,PayPal,555-0935
+1455,Charlotte Wright,charlotte.wright@email.com,Home & Kitchen,Blender,5,89.99,2023-01-25,2023-04-10,UK,Debit Card,555-0533
+1456,Jane Evans,JANE.EVANS@EMAIL.COM,Electronics,USB Cable,2,,2023-05-23,2023-14-01,Germany,Credit Card,555-0918
+1457,Daniel Hall,DANIEL.HALL@EMAIL.COM,Home & Kitchen,Coffee Maker,1,65.0,2023-06-09,31/01/2023,Australia,,555-0386
+1458,Jason Carter,jason.carter@email.com,Toys,  Lego Set  ,3,49.99,05/06/2023,,Canada,Debit Card,555-0398
+1459,,victoria.white@email.com,Books,Comic Book,2,9.99,20/02/2023,2023-04-22,canada,Credit Card,555-0896
+1460,Nina Adams,nina.adams@email.com,Toys,Remote  Car,-1,29.99,2023-01-13,18/02/2023,uk,PayPal,555-0782
+1461,Olivia Green,olivia.green@email.com,Books,  Cookbook  ,1,,2023-06-26,,Australia,PayPal,555-0516
+1462,Amelia Roberts,amelia.roberts@email.com,Beauty,Nail Polish,2,7.99,2023-06-26,03/13/2023,United Kingdom,Bank Transfer,
+1463,Sarah Patel,SARAH.PATEL@EMAIL.COM,Apparel,Hoodie,4,40.0,26/05/2023,2023-02-21,United Kingdom,PayPal,555-0630
+1464,Joshua Brown,joshua.brown@email.com,Toys,Lego Set,-1,49.99,2023-03-23,29/03/2023,Canada,Bank Transfer,
+1465,Lisa Patel,LISA.PATEL@EMAIL.COM,Toys,Action Figure,-1,24.99,2023-01-15,2023-05-17,germany,Credit Card,555-0423
+1466,Andrew Mitchell,andrew.mitchell@email.com,Electronics,Wireless Mouse,5,19.99,2023-06-25,2023-06-24,australia,Bank Transfer,555-0208
+1467,Sophia Smith,sophia.smith@email.com,Books,Biography,1,,05/19/2023,10/06/2023,AUS,PayPal,555-0877
+1468,Amelia Davis,amelia.davis@email.com,Beauty,Nail Polish,3,7.99,06/04/2023,2023-01-28,germany,Bank Transfer,
+1469,Ryan Adams,ryan.adams@email.com,Apparel,,1,40.0,2023-02-08,2023-02-03,Germany,Credit Card,555-0903
+1470,Charlotte Smith,charlotte.smith@email.com,Home & Kitchen,Kettle,1,22.5,03/04/2023,02/05/2023,UK,Bank Transfer,555-0632
+1471,Adam Young,adam.young@email.com,Electronics,Webcam,1,34.99,2023-02-04,06/01/2023,USA,PayPal,555-0568
+1472,Amelia Smith,amelia.smith@email.com,Beauty,Shampoo,3,11.5,2023-15-04,13/02/2023,U.S.A.,Bank Transfer,555-0839
+1473,Hannah Wilson,hannah.wilson@email.com,Books,Fiction Novel,3,12.5,2023-01-03,2023-05-01,CA,Debit Card,555-0881
+1474,  George Hill  ,george.hill@email.com,Beauty,  Face Cream  ,3,27.0,2023-02-02,01/17/2023,USA,,555-0810
+1475,  Jane Patel  ,jane.patel@email.com,Beauty,Face Cream,1,27.0,01/21/2023,2023-01-01,Canada,PayPal,555-0508
+1476,Amelia Hill,amelia.hill@email.com,Books,Cookbook,-1,,03/09/2023,2023-02-18,Canada,Bank Transfer,555-0376
+1477,David  Fisher,DAVID.FISHER@EMAIL.COM,Beauty,Lipstick,2,18.99,2023-01-17,2023-06-08,USA,Credit Card,555-0189
+1478,Justin Patel,justin.patel@email.com,Beauty,Perfume,3,65.0,05/20/2023,26/06/2023,australia,Credit Card,555-0472
+1479,Ava Baker,ava.baker@email.com,Home & Kitchen,Coffee Maker,3,,06/01/2023,,Canada,Bank Transfer,555-0152
+1480,,robert.green@email.com,Electronics,Laptop Stand,1,29.99,03/05/2023,05/07/2023,uk,Debit Card,555-0102
+1481,Jane White,jane.white@email.com,Apparel,Jeans,5,55.0,04/17/2023,01/03/2023,australia,PayPal,555-0471
+1482,Adam Young,adam.young@email.com,Books,Comic Book,5,9.99,2023-01-25,2023-01-21,uk,Bank Transfer,555-0568
+1483,Justin Martin,justin.martin@email.com,Books,Comic Book,1,9.99,03/22/2023,2023-06-02,United Kingdom,Debit Card,
+1484,Daniel Martin,daniel.martin@email.com,Apparel,T-Shirt,1,15.0,2023-02-10,2023-03-12,AUS,Bank Transfer,555-0352
+1485,Emily  Adams,emily.adams@email.com,Home & Kitchen,Toaster,1,25.99,2023-05-26,,uk,Debit Card,
+1486,Mike  Adams,mike.adams@email.com,Toys,Lego Set,-1,49.99,2023-02-09,30/01/2023,AUS,PayPal,555-0586
+1487,Mike Scott,,Books,Fiction Novel,-1,12.5,2023-06-21,,Australia,PayPal,
+1487,Mike Scott,,Books,Fiction Novel,-1,12.5,2023-06-21,,Australia,PayPal,
+1488,  Mike Lee  ,mike.lee@email.com,Apparel,  Summer Dress  ,-1,45.0,21/02/2023,2023-03-08,Australia,Credit Card,555-0666
+1489,William Baker,william.baker@email.com,Beauty,Lipstick,2,18.99,2023-04-29,03/06/2023,United Kingdom,Bank Transfer,555-0599
+1490,Andrew  Cook,andrew.cook@email.com,Home & Kitchen,Blender,1,89.99,2023-01-13,2023-03-19,US,Credit Card,555-0805
+1491,Olivia Green,OLIVIA.GREEN@EMAIL.COM,Electronics,Webcam,1,34.99,2023-01-04,29/05/2023,Australia,Credit Card,555-0516
+1492,  Matthew Patel  ,matthew.patel@email.com,Apparel,Hoodie,2,40.0,07/01/2023,2023-06-26,canada,Debit Card,555-0713
+1493,Natalie Fisher,natalie.fisher@email.com,Toys,Puzzle,3,9.99,05/22/2023,04/15/2023,uk,Debit Card,555-0919
+1494,Ryan Smith,ryan.smith@email.com,Books,Comic Book,1,9.99,06/10/2023,02/10/2023,uk,,555-0460
+1495,Mike Baker,mike.baker@email.com,Apparel,T-Shirt,1,15.0,2023-04-12,2023-04-15,uk,Debit Card,555-0581
+1496,Charlotte Lopez,charlotte.lopez@email.com,Beauty,Face Cream,2,,01/31/2023,2023-01-19,U.S.A.,Bank Transfer,555-0170
+1497,Daniel Johnson,daniel.johnson@email.com,  Books  ,Biography,3,,2023-05-18,2023-03-31,australia,Credit Card,555-0847
+1498,Andrew Fisher,andrew.fisher@email.com,Electronics,Laptop Stand,2,29.99,2023-06-07,2023-06-01,Australia,Bank Transfer,
+1499,Isabella Campbell,ISABELLA.CAMPBELL@EMAIL.COM,Apparel,Jeans,3,55.0,2023-02-20,,Canada,Bank Transfer,555-0296
+1500,,ava.brown@email.com,  Home & Kitchen  ,Air Fryer,1,120.0,2023-04-21,2023-04-05,uk,Bank Transfer,555-0626
+1501,Chris Martin,CHRIS.MARTIN@EMAIL.COM,Electronics,Wireless Mouse,1,19.99,2023-02-20,23/05/2023,CA,,555-0775
+1502,Ryan Mitchell,ryan.mitchell@email.com,Toys,Lego  Set,2,49.99,2023-03-04,2023-05-02,canada,,555-0558
+1503,Jonathan Mitchell,jonathan.mitchell@email.com,Books,Biography,2,18.0,2023-04-21,01/08/2023,Australia,PayPal,555-0205
+1504,Ella Mitchell,ella.mitchell@email.com,Books,Comic Book,1,9.99,06/30/2023,,Germany,Bank Transfer,555-0505
+1505,Scott Young,scott.young@email.com,Toys,Remote Car,1,29.99,2023-03-29,11/03/2023,United States,,555-0816
+1506,Ryan Phillips,ryan.phillips@email.com,Beauty,Lipstick,2,18.99,19/05/2023,05/14/2023,uk,Debit Card,555-0269
+1507,David Brown,david.brown@email.com,  Toys  ,Lego Set,2,49.99,2023-04-11,2023-03-07,AUS,Bank Transfer,555-0650
+1508,Jonathan  Green,jonathan.green@email.com,Apparel,Running Shoes,1,60.0,21/05/2023,2023-06-25,UK,Debit Card,555-0652
+1509,Kevin Bell,kevin.bell@email.com,Toys,  Remote Car  ,3,29.99,2023-02-22,07/06/2023,canada,Debit Card,555-0448
+1510,Ava Allen,ava.allen@email.com,  Home & Kitchen  ,Air Fryer,1,120.0,2023-04-24,2023-14-07,AUS,PayPal,555-0653
+1511,Justin Mitchell,justin.mitchell@email.com,  Beauty  ,  Perfume  ,1,65.0,22/03/2023,03/16/2023,Canada,,555-0548
+1512,Andrew Mitchell,ANDREW.MITCHELL@EMAIL.COM,Books,Self-Help Guide,1,16.5,10/03/2023,02/10/2023,UK,,555-0395
+1513,David Brown,david.brown@email.com,Books,Cookbook,2,22.0,02/17/2023,01/18/2023,australia,Credit Card,555-0650
+1514,Samantha Lee,samantha.lee@email.com,Electronics,Laptop Stand,1,29.99,04/05/2023,2023-03-04,AUS,,555-0334
+1515,Nina Allen,nina.allen@email.com,Books,Cookbook,1,22.0,2023-06-05,01/01/2023,CA,Bank Transfer,555-0344
+1516,Natalie  Fisher,natalie.fisher@email.com,Books,Cookbook,1,22.0,2023-03-18,07/04/2023,germany,Debit Card,555-0153
+1517,Samantha  Roberts,samantha.roberts@email.com,Apparel,T-Shirt,4,15.0,2023-02-22,03/04/2023,australia,Bank Transfer,
+1518,Samantha Lee,samantha.lee@email.com,Apparel,Summer Dress,2,45.0,2023-01-03,2023-13-11,Germany,Bank Transfer,555-0334
+1519,Andrew Cook,ANDREW.COOK@EMAIL.COM,  Toys  ,Remote Car,-1,29.99,2023-03-26,02/06/2023,canada,PayPal,555-0805
+1520,Matthew Smith,matthew.smith@email.com,Electronics,Wireless Mouse,1,19.99,2023-05-04,2023-02-12,uk,Debit Card,555-0499
+1521,Justin Scott,justin.scott@email.com,Beauty,Nail Polish,-1,7.99,2023-02-27,11/05/2023,Germany,PayPal,555-0763
+1522,  Charlotte Lopez  ,charlotte.lopez@email.com,Toys,Action Figure,4,24.99,26/03/2023,2023-05-04,AUS,Bank Transfer,555-0170
+1523,  George Reed  ,george.reed@email.com,Home & Kitchen,Coffee Maker,4,65.0,06/06/2023,2023-06-01,UK,PayPal,555-0808
+1523,  George Reed  ,george.reed@email.com,Home & Kitchen,Coffee Maker,4,65.0,06/06/2023,2023-06-01,UK,PayPal,555-0808
+1524,Emily Mitchell,emily.mitchell@email.com,Apparel,Summer Dress,3,45.0,12/02/2023,,USA,,555-0935
+1525,Chris Martin,chris.martin@email.com,Electronics,Smartwatch,2,199.99,05/08/2023,,Germany,PayPal,555-0775
+1526,Matthew Smith,matthew.smith@email.com,Home & Kitchen,Coffee Maker,1,65.0,2023-01-16,02/02/2023,USA,Debit Card,555-0499
+1527,Amelia Fisher,amelia.fisher@email.com,Apparel,Winter Jacket,4,150.0,09/01/2023,2023-04-29,USA,PayPal,555-0227
+1528,Robert  Clark,robert.clark@email.com,Home & Kitchen,Blender,1,89.99,03/13/2023,03/01/2023,germany,,555-0459
+1529,Olivia Young,olivia.young@email.com,Toys,Remote Car,2,29.99,01/06/2023,12/01/2023,United States,,555-0779
+1530,James Edwards,james.edwards@email.com,Home & Kitchen,Kettle,2,22.5,2023-02-28,2023-13-03,US,Debit Card,555-0982
+1531,Andrew  Mitchell,andrew.mitchell@email.com,Home & Kitchen,Cutting Board,-1,14.99,10/04/2023,2023-01-04,usa,PayPal,555-0668
+1532,John Hall,john.hall@email.com,Apparel,Jeans,-1,55.0,2023-02-01,,usa,Bank Transfer,555-0889
+1533,Eric Green,eric.green@email.com,Apparel,Winter Jacket,4,150.0,2023-01-05,03/29/2023,germany,Bank Transfer,555-0911
+1534,,robert.clark@email.com,Toys,Lego Set,2,49.99,2023-04-28,2023-01-11,AUS,Bank Transfer,
+1535,Emily Clark,emily.clark@email.com,Electronics,USB Cable,1,8.99,2023-03-29,,DE,Debit Card,555-0561
+1536,Ella Smith,ella.smith@email.com,Electronics,USB Cable,3,8.99,2023-14-18,01/24/2023,uk,PayPal,
+1537,Zoe Smith,ZOE.SMITH@EMAIL.COM,Toys,Lego Set,-1,49.99,22/05/2023,11/01/2023,germany,Debit Card,555-0665
+1538,Emily Clark,emily.clark@email.com,Home & Kitchen,Blender,3,89.99,2023-01-27,02/02/2023,DE,PayPal,
+1539,  Chris Bell  ,chris.bell@email.com,Toys,Action Figure,3,24.99,29/05/2023,2023-02-01,germany,PayPal,
+1540,Sarah King,SARAH.KING@EMAIL.COM,Electronics,Webcam,1,34.99,2023-03-12,2023-01-29,Canada,PayPal,555-0373
+1541,David Adams,david.adams@email.com,Beauty,  Shampoo  ,5,11.5,2023-14-13,2023-01-16,United Kingdom,Bank Transfer,555-0296
+1542,Kevin Young,kevin.young@email.com,Apparel,T-Shirt,4,15.0,2023-13-23,04/09/2023,Australia,Bank Transfer,
+1543,Adam Parker,ADAM.PARKER@EMAIL.COM,Apparel,Summer Dress,2,45.0,05/28/2023,01/01/2023,DE,Debit Card,555-0678
+1544,Lisa Patel,lisa.patel@email.com,Toys,Remote Car,3,29.99,02/20/2023,2023-04-02,AUS,Bank Transfer,555-0423
+1545,Charlotte Lopez,charlotte.lopez@email.com,Books,Cookbook,2,22.0,2023-01-25,2023-04-15,canada,PayPal,
+1546,Hannah Wilson,HANNAH.WILSON@EMAIL.COM,  Beauty  ,  Face Cream  ,5,27.0,2023-03-26,2023-15-28,canada,Debit Card,
+1547,James Davis,james.davis@email.com,Beauty,Shampoo,2,11.5,2023-03-17,06/08/2023,Canada,Bank Transfer,
+1548,Amanda Clark,amanda.clark@email.com,Books,Fiction Novel,1,12.5,2023-02-09,12/02/2023,Canada,,555-0946
+1549,Jason Allen,jason.allen@email.com,Home & Kitchen,Cutting Board,5,14.99,2023-02-24,2023-05-18,uk,,555-0873
+1550,Andrew Nelson,andrew.nelson@email.com,Toys,Puzzle,1,9.99,2023-06-05,2023-03-28,US,,555-0984
+1551,  Natalie Phillips  ,natalie.phillips@email.com,Beauty,Lipstick,5,18.99,2023-01-08,2023-06-20,United Kingdom,Bank Transfer,555-0651
+1552,Ryan Carter,ryan.carter@email.com,Beauty,Nail Polish,1,7.99,2023-04-08,16/03/2023,United Kingdom,,555-0551
+1553,Isabella Campbell,ISABELLA.CAMPBELL@EMAIL.COM,Toys,Board Game,5,,01/01/2023,12/06/2023,Germany,Credit Card,555-0296
+1554,  Natalie Baker  ,natalie.baker@email.com,Beauty,  Face Cream  ,-1,27.0,04/15/2023,2023-06-07,Australia,Debit Card,555-0730
+1555,Amelia Edwards,amelia.edwards@email.com,  Toys  ,Lego  Set,-1,49.99,10/06/2023,2023-05-21,U.S.A.,Bank Transfer,555-0676
+1556,Nina  Wright,nina.wright@email.com,Beauty,Lipstick,4,18.99,04/18/2023,2023-05-16,usa,Debit Card,555-0916
+1557,Brandon Davis,brandon.davis@email.com,  Beauty  ,Lipstick,3,18.99,2023-02-19,2023-03-20,canada,,555-0971
+1558,Adam Reed,adam.reed@email.com,Home & Kitchen,Coffee Maker,1,65.0,2023-03-16,02/22/2023,UK,Credit Card,555-0933
+1559,Samantha Roberts,samantha.roberts@email.com,Toys,Lego Set,2,49.99,05/07/2023,2023-02-27,usa,,555-0100
+1560,  Kevin Young  ,kevin.young@email.com,Electronics,Wireless Mouse,1,19.99,2023-05-31,05/21/2023,USA,Bank Transfer,555-0210
+1561,Emily Walker,EMILY.WALKER@EMAIL.COM,Apparel,Jeans,3,55.0,2023-03-21,13/06/2023,USA,PayPal,555-0627
+1562,Amanda King,amanda.king@email.com,Apparel,Summer Dress,3,45.0,10/01/2023,11/01/2023,U.S.A.,Credit Card,555-0165
+1563,Sophia Brown,sophia.brown@email.com,Toys,Puzzle,3,9.99,2023-01-07,03/24/2023,Germany,Bank Transfer,555-0723
+1564,Matthew Smith,matthew.smith@email.com,Toys,Action  Figure,2,24.99,03/03/2023,,USA,PayPal,555-0499
+1565,  John White  ,john.white@email.com,Beauty,Lipstick,5,18.99,13/01/2023,17/01/2023,US,Bank Transfer,555-0798
+1566,John Walker,john.walker@email.com,Beauty,Lipstick,-1,18.99,2023-06-23,07/02/2023,DE,PayPal,555-0843
+1567,William Lee,william.lee@email.com,Apparel,Winter Jacket,4,150.0,2023-04-15,2023-04-12,Germany,,555-0151
+1568,Jason Evans,jason.evans@email.com,Home & Kitchen,Kettle,-1,22.5,2023-03-30,2023-02-06,UK,Bank Transfer,555-0865
+1569,Victoria Mitchell,victoria.mitchell@email.com,Electronics,USB Cable,5,8.99,18/02/2023,31/01/2023,usa,PayPal,555-0258
+1570,,,,,,,,,,,
+1570,Adam White,adam.white@email.com,  Books  ,Comic Book,4,9.99,2023-01-15,05/09/2023,Australia,Debit Card,
+1571,Justin Nelson,justin.nelson@email.com,Apparel,  Running Shoes  ,5,60.0,05/14/2023,2023-06-14,CA,Bank Transfer,555-0523
+1572,Ella Smith,ELLA.SMITH@EMAIL.COM,Beauty,Shampoo,1,11.5,2023-05-06,2023-02-11,Germany,Debit Card,555-0868
+1573,Mike Adams,mike.adams@email.com,Electronics,Smartwatch,-1,199.99,02/22/2023,,Australia,Bank Transfer,
+1574,Andrew Cook,andrew.cook@email.com,Toys,Action Figure,2,24.99,29/05/2023,2023-03-17,usa,Bank Transfer,555-0805
+1575,Mia Hall,mia.hall@email.com,Electronics,Wireless Mouse,1,19.99,05/18/2023,2023-05-13,AUS,Credit Card,555-0919
+1576,Ava Foster,ava.foster@email.com,Books,Fiction Novel,3,12.5,2023-01-06,2023-06-12,AUS,Credit Card,555-0921
+1576,Ava Foster,ava.foster@email.com,Books,Fiction Novel,3,12.5,2023-01-06,2023-06-12,AUS,Credit Card,555-0921
+1577,Lily Reed,lily.reed@email.com,Beauty,Shampoo,1,11.5,06/22/2023,2023-14-18,United Kingdom,PayPal,555-0470
+1578,,ZOE.ROBERTS@EMAIL.COM,Electronics,USB Cable,-1,8.99,21/04/2023,02/10/2023,UK,,555-0452
+1579,  Jason Edwards  ,JASON.EDWARDS@EMAIL.COM,Home & Kitchen,Toaster,3,25.99,2023-05-22,2023-04-26,DE,,555-0331
+1580,George Lopez,george.lopez@email.com,Books,Biography,4,18.0,2023-06-10,04/09/2023,Germany,,555-0283
+1581,  Mia Hall  ,mia.hall@email.com,Beauty,Shampoo,3,11.5,19/06/2023,08/06/2023,UK,,555-0919
+1582,Matthew Campbell,matthew.campbell@email.com,Toys,Action Figure,1,24.99,17/05/2023,02/26/2023,CA,Bank Transfer,
+1583,Jason Clark,jason.clark@email.com,Home & Kitchen,Coffee Maker,2,65.0,16/05/2023,2023-05-10,canada,Debit Card,555-0669
+1584,  John Campbell  ,john.campbell@email.com,Toys,Lego Set,-1,49.99,2023-05-04,30/06/2023,USA,Credit Card,555-0391
+1585,  Charlotte Phillips  ,charlotte.phillips@email.com,Books,Self-Help Guide,-1,16.5,2023-15-23,2023-02-08,australia,,
+1586,Grace Doe,grace.doe@email.com,Electronics,Laptop Stand,3,29.99,23/05/2023,2023-03-26,DE,,555-0498
+1587,Charlotte Lopez,charlotte.lopez@email.com,Beauty,Lipstick,4,18.99,07/06/2023,2023-06-07,uk,PayPal,
+1588,David Young,david.young@email.com,Apparel,Summer Dress,1,45.0,2023-05-04,04/19/2023,United Kingdom,PayPal,555-0961
+1589,Ava Allen,ava.allen@email.com,  Apparel  ,Hoodie,4,40.0,04/04/2023,01/18/2023,usa,Credit Card,555-0786
+1590,Sarah Patel,sarah.patel@email.com,Electronics,Wireless Mouse,-1,19.99,02/10/2023,01/07/2023,United Kingdom,Debit Card,555-0630
+1591,Daniel Johnson,daniel.johnson@email.com,Apparel,Winter Jacket,1,150.0,06/18/2023,05/21/2023,australia,PayPal,555-0847
+1592,Ryan Adams,ryan.adams@email.com,Home & Kitchen,Cutting Board,2,14.99,20/04/2023,13/06/2023,Canada,Debit Card,555-0903
+1593,Jonathan Campbell,jonathan.campbell@email.com,Beauty,  Perfume  ,2,65.0,2023-03-05,2023-03-06,australia,Credit Card,555-0489
+1594,Lisa Nelson,lisa.nelson@email.com,Toys,  Board Game  ,1,34.99,05/29/2023,,UK,Credit Card,555-0220
+1595,Amanda  Brown,amanda.brown@email.com,Books,Comic Book,-1,9.99,03/31/2023,06/04/2023,germany,Bank Transfer,555-0161
+1596,Daniel Hall,daniel.hall@email.com,  Apparel  ,Running Shoes,5,60.0,2023-13-27,12/02/2023,Canada,Bank Transfer,
+1597,Nina Carter,nina.carter@email.com,Electronics,Bluetooth  Speaker,4,,2023-02-08,2023-06-25,CA,,555-0383
+1598,,adam.davis@email.com,Beauty,Nail Polish,5,7.99,2023-02-24,08/04/2023,CA,PayPal,
+1599,Justin Scott,justin.scott@email.com,Books,Comic Book,1,9.99,20/06/2023,2023-03-15,US,PayPal,555-0763
+1600,Brandon Clark,brandon.clark@email.com,  Beauty  ,Nail Polish,5,7.99,2023-04-27,02/04/2023,usa,Bank Transfer,555-0940
+1601,Victoria Lee,victoria.lee@email.com,Books,Cookbook,-1,22.0,2023-06-03,2023-01-22,usa,Credit Card,555-0334
+1602,Adam Young,adam.young@email.com,Electronics,Wireless Mouse,1,19.99,2023-05-25,2023-03-20,australia,Bank Transfer,555-0568
+1603,Amelia Phillips,amelia.phillips@email.com,Electronics,Keyboard,-1,39.99,04/16/2023,2023-01-24,Canada,Credit Card,555-0248
+1604,Amanda King,AMANDA.KING@EMAIL.COM,Electronics,Bluetooth Speaker,1,45.5,2023-01-21,16/05/2023,canada,Bank Transfer,555-0165
+1605,Emily Clark,EMILY.CLARK@EMAIL.COM,Electronics,  Laptop Stand  ,2,29.99,04/14/2023,23/04/2023,CA,Credit Card,555-0561
+1606,Zoe Foster,zoe.foster@email.com,Apparel,Hoodie,1,40.0,2023-04-25,2023-15-06,USA,Debit Card,555-0735
+1607,Ryan Adams,ryan.adams@email.com,Electronics,Laptop Stand,-1,,2023-06-15,2023-06-05,germany,Credit Card,
+1608,Mia Parker,,Books,Comic Book,2,9.99,04/22/2023,12/05/2023,canada,PayPal,
+1609,Mike Wright,mike.wright@email.com,Home & Kitchen,Blender,1,89.99,2023-06-20,2023-03-08,CA,,555-0645
+1610,James Adams,james.adams@email.com,Electronics,Webcam,-1,34.99,2023-06-19,2023-05-20,germany,,555-0378
+1611,Amelia Hill,amelia.hill@email.com,Electronics,Laptop Stand,-1,,2023-05-02,2023-02-18,australia,Bank Transfer,555-0376
+1612,Olivia Green,olivia.green@email.com,Books,Comic Book,5,9.99,12/01/2023,2023-01-23,U.S.A.,Debit Card,
+1613,Nina King,nina.king@email.com,Beauty,Perfume,1,65.0,18/04/2023,05/20/2023,US,Debit Card,555-0370
+1614,David Phillips,david.phillips@email.com,Toys,Remote  Car,1,,2023-03-10,2023-06-07,Germany,Debit Card,
+1615,Andrew Davis,andrew.davis@email.com,Beauty,Shampoo,3,11.5,02/11/2023,2023-02-24,DE,PayPal,555-0330
+1616,Nina Nelson,nina.nelson@email.com,Home  & Kitchen,Toaster,1,25.99,2023-06-16,2023-03-12,australia,,555-0434
+1617,Amelia Davis,amelia.davis@email.com,Electronics,Keyboard,4,39.99,25/01/2023,2023-05-13,Germany,,555-0422
+1618,Robert Johnson,robert.johnson@email.com,Books,Comic  Book,2,9.99,29/03/2023,2023-01-13,U.S.A.,Credit Card,
+1619,Amelia Hill,AMELIA.HILL@EMAIL.COM,  Home & Kitchen  ,Cutting Board,-1,14.99,2023-02-23,06/15/2023,germany,Debit Card,555-0376
+1620,Victoria  Bell,victoria.bell@email.com,Books,Self-Help Guide,2,16.5,2023-04-22,,DE,,555-0674
+1621,Justin Lee,justin.lee@email.com,Home & Kitchen,,1,14.99,2023-03-08,06/12/2023,canada,Bank Transfer,
+1622,Victoria Bell,victoria.bell@email.com,Home & Kitchen,Coffee Maker,4,65.0,2023-06-18,2023-03-22,AUS,Bank Transfer,555-0674
+1622,Victoria Bell,victoria.bell@email.com,Home & Kitchen,Coffee Maker,4,65.0,2023-06-18,2023-03-22,AUS,Bank Transfer,555-0674
+1623,Sofia Evans,sofia.evans@email.com,Electronics,Wireless Mouse,5,19.99,05/07/2023,,australia,PayPal,555-0924
+1624,Amelia Smith,amelia.smith@email.com,Home & Kitchen,Blender,2,89.99,03/05/2023,2023-05-31,CA,PayPal,555-0839
+1625,Olivia Green,olivia.green@email.com,Apparel,Running Shoes,1,60.0,20/03/2023,02/07/2023,australia,,555-0418
+1626,Robert Clark,,Books,Cookbook,2,22.0,2023-02-13,2023-05-18,canada,Credit Card,555-0891
+1627,William Nelson,WILLIAM.NELSON@EMAIL.COM,Toys,Puzzle,3,9.99,03/10/2023,2023-03-20,Germany,Bank Transfer,555-0552
+1628,Mike Scott,mike.scott@email.com,Apparel,Summer Dress,2,45.0,17/05/2023,06/08/2023,Germany,,555-0395
+1629,William Nelson,william.nelson@email.com,Toys,Remote Car,4,29.99,2023-02-09,05/04/2023,DE,Debit Card,
+1630,Charlotte Parker,charlotte.parker@email.com,Beauty,Shampoo,5,11.5,2023-05-26,2023-06-15,Canada,PayPal,
+1631,,brandon.davis@email.com,Home & Kitchen,Blender,1,89.99,2023-04-29,,germany,,
+1632,Eric Green,ERIC.GREEN@EMAIL.COM,Apparel,Running Shoes,2,60.0,06/16/2023,2023-05-11,United Kingdom,Credit Card,
+1633,,victoria.fisher@email.com,Books,  Self-Help Guide  ,1,,2023-05-31,,United Kingdom,Credit Card,555-0529
+1634,George  Martin,george.martin@email.com,Beauty,Face Cream,2,27.0,19/05/2023,01/06/2023,United States,,555-0621
+1635,  Andrew Hill  ,andrew.hill@email.com,Electronics,USB  Cable,2,8.99,2023-05-14,2023-06-19,DE,,555-0888
+1635,  Andrew Hill  ,andrew.hill@email.com,Electronics,USB  Cable,2,8.99,2023-05-14,2023-06-19,DE,,555-0888
+1636,Zoe Cook,zoe.cook@email.com,Beauty,Lipstick,5,18.99,05/24/2023,2023-01-21,DE,Debit Card,555-0262
+1637,John White,john.white@email.com,Books,Comic Book,1,9.99,06/22/2023,2023-06-01,US,Debit Card,555-0177
+1638,  Justin Clark  ,JUSTIN.CLARK@EMAIL.COM,Toys,Action Figure,2,24.99,2023-15-22,2023-04-04,U.S.A.,Bank Transfer,
+1639,Andrew  Fisher,ANDREW.FISHER@EMAIL.COM,Home & Kitchen,Cutting  Board,1,14.99,2023-03-13,06/16/2023,germany,Credit Card,
+1640,Justin  Mitchell,justin.mitchell@email.com,Electronics,Wireless  Mouse,1,19.99,2023-02-15,2023-06-18,US,Bank Transfer,
+1641,Jane Phillips,jane.phillips@email.com,Electronics,Smartwatch,2,199.99,27/05/2023,03/17/2023,US,Credit Card,555-0303
+1642,,david.green@email.com,Toys,Puzzle,5,9.99,01/22/2023,2023-01-19,uk,Debit Card,555-0437
+1643,Adam Parker,adam.parker@email.com,Apparel,Winter Jacket,4,150.0,2023-05-20,02/19/2023,australia,Debit Card,555-0678
+1644,Robert  Clark,robert.clark@email.com,Electronics,Smartwatch,5,199.99,2023-04-03,2023-04-04,United States,Credit Card,555-0459
+1645,Daniel Phillips,,Electronics,Wireless Mouse,5,19.99,2023-06-03,2023-06-30,Australia,Credit Card,555-0981
+1646,Andrew Cook,andrew.cook@email.com,Home & Kitchen,Air Fryer,5,120.0,2023-01-16,2023-06-29,germany,,555-0805
+1647,Daniel Hill,daniel.hill@email.com,Electronics,Keyboard,5,39.99,2023-06-02,01/06/2023,canada,PayPal,555-0435
+1648,,,,,,,,,,,
+1648,Brian Allen,brian.allen@email.com,Home & Kitchen,Blender,2,89.99,28/06/2023,2023-06-10,DE,PayPal,
+1649,Victoria Hill,victoria.hill@email.com,Books,Comic Book,1,9.99,2023-04-20,2023-04-23,AUS,Debit Card,555-0606
+1650,Lily Carter,lily.carter@email.com,Electronics,Wireless Mouse,4,19.99,2023-13-27,2023-01-03,Australia,,555-0614
+1651,Nina Adams,nina.adams@email.com,Apparel,Running Shoes,1,,2023-01-11,,US,Bank Transfer,555-0782
+1652,Grace Turner,grace.turner@email.com,Beauty,Lipstick,5,18.99,2023-05-20,2023-02-17,DE,PayPal,555-0966
+1653,David Brown,DAVID.BROWN@EMAIL.COM,Books,Self-Help Guide,1,16.5,2023-04-24,02/11/2023,Canada,Credit Card,555-0650
+1654,Amanda Brown,amanda.brown@email.com,Apparel,Jeans,1,55.0,04/22/2023,2023-05-21,US,Debit Card,555-0161
+1655,  Emily Evans  ,emily.evans@email.com,Toys,  Puzzle  ,1,9.99,2023-02-09,12/03/2023,AUS,,555-0140
+1656,Brandon Davis,brandon.davis@email.com,Home & Kitchen,Kettle,1,22.5,2023-03-13,2023-02-03,U.S.A.,Credit Card,555-0971
+1657,Olivia Campbell,,Home  & Kitchen,Kettle,5,22.5,01/27/2023,2023-02-03,CA,Bank Transfer,555-0180
+1658,Robert Hill,robert.hill@email.com,Toys,Remote Car,2,29.99,06/16/2023,2023-06-24,USA,,555-0490
+1659,Robert Johnson,robert.johnson@email.com,  Home & Kitchen  ,Cutting Board,1,14.99,2023-13-18,23/05/2023,Canada,,555-0980
+1660,Chris Johnson,chris.johnson@email.com,Toys,Action Figure,2,24.99,2023-04-21,06/04/2023,United States,Credit Card,555-0415
+1661,Ella Smith,ella.smith@email.com,Beauty,Shampoo,3,11.5,24/03/2023,2023-05-12,DE,Credit Card,555-0868
+1662,Sarah Parker,SARAH.PARKER@EMAIL.COM,Home  & Kitchen,Cutting Board,3,14.99,2023-03-14,2023-04-04,CA,Bank Transfer,555-0853
+1663,Mia Walker,mia.walker@email.com,Books,Self-Help Guide,2,16.5,31/05/2023,12/06/2023,australia,Credit Card,555-0667
+1664,David Wilson,david.wilson@email.com,Apparel,Summer Dress,3,,27/03/2023,2023-02-17,US,PayPal,555-0774
+1665,Eric Perez,eric.perez@email.com,  Apparel  ,Winter Jacket,4,150.0,20/06/2023,03/05/2023,UK,PayPal,
+1666,Michael Wright,michael.wright@email.com,Toys,Lego Set,5,49.99,2023-02-06,2023-04-25,UK,Debit Card,555-0718
+1667,George Wilson,george.wilson@email.com,Electronics,Smartwatch,2,199.99,2023-06-23,03/29/2023,CA,Credit Card,555-0489
+1668,Olivia Scott,olivia.scott@email.com,Books,Comic Book,1,,2023-06-16,05/04/2023,United Kingdom,PayPal,555-0165
+1669,,george.martin@email.com,Books,Cookbook,1,22.0,09/06/2023,04/11/2023,canada,,555-0621
+1670,Charlotte Phillips,charlotte.phillips@email.com,Home & Kitchen,  Air Fryer  ,1,120.0,06/29/2023,2023-02-14,Australia,Debit Card,555-0777
+1671,,sophia.nelson@email.com,Toys,Board Game,1,34.99,2023-05-08,2023-02-21,AUS,,555-0750
+1672,Grace Davis,grace.davis@email.com,Books,Self-Help Guide,2,16.5,05/03/2023,02/03/2023,United Kingdom,PayPal,555-0873
+1673,,hannah.hill@email.com,Home & Kitchen,Kettle,1,22.5,2023-01-15,03/28/2023,United Kingdom,Credit Card,555-0444
+1674,Amelia Baker,amelia.baker@email.com,Apparel,Running Shoes,2,,24/05/2023,2023-15-24,UK,Bank Transfer,
+1675,James Davis,james.davis@email.com,Apparel,Summer Dress,2,45.0,2023-06-18,2023-03-10,CA,Bank Transfer,555-0975
+1676,Grace  Doe,grace.doe@email.com,Electronics,Keyboard,1,,2023-02-10,2023-05-08,canada,Bank Transfer,555-0498
+1677,Victoria Mitchell,victoria.mitchell@email.com,Electronics,Bluetooth Speaker,4,45.5,01/21/2023,2023-06-22,Australia,,555-0258
+1678,David Young,david.young@email.com,Toys,Lego Set,4,49.99,12/05/2023,01/12/2023,Canada,Credit Card,
+1679,Emily Adams,emily.adams@email.com,Apparel,Summer Dress,-1,45.0,13/04/2023,2023-03-21,australia,PayPal,
+1680,Hannah Hill,hannah.hill@email.com,Books,Comic Book,1,9.99,29/01/2023,27/02/2023,Australia,Credit Card,555-0444
+1681,Justin  Martin,justin.martin@email.com,Toys,Remote Car,3,29.99,2023-04-16,09/03/2023,United Kingdom,Debit Card,555-0380
+1682,Adam Wilson,adam.wilson@email.com,Books,Biography,1,18.0,02/07/2023,04/18/2023,Germany,Credit Card,555-0999
+1683,Ava Allen,AVA.ALLEN@EMAIL.COM,Home  & Kitchen,,1,89.99,03/05/2023,03/31/2023,Australia,Debit Card,555-0653
+1684,Eric Phillips,eric.phillips@email.com,Home & Kitchen,Kettle,2,22.5,2023-04-02,29/04/2023,usa,Credit Card,555-0324
+1685,Olivia Lopez,olivia.lopez@email.com,Beauty,Lipstick,-1,18.99,2023-03-25,27/02/2023,uk,Debit Card,555-0391
+1686,Rachel Brown,rachel.brown@email.com,Beauty,Perfume,4,65.0,2023-01-08,16/06/2023,AUS,Debit Card,
+1687,Zoe Moore,zoe.moore@email.com,Home & Kitchen,Toaster,1,25.99,01/13/2023,2023-03-13,germany,PayPal,
+1688,James Bell,james.bell@email.com,  Home & Kitchen  ,Air Fryer,1,120.0,2023-03-06,,Canada,,555-0261
+1689,  Joshua Mitchell  ,joshua.mitchell@email.com,Electronics,Bluetooth Speaker,2,45.5,01/21/2023,23/05/2023,Canada,,555-0224
+1690,Victoria Fisher,victoria.fisher@email.com,Electronics,Smartwatch,1,199.99,14/01/2023,16/04/2023,canada,,555-0529
+1691,William Nelson,william.nelson@email.com,Apparel,Hoodie,-1,40.0,2023-06-23,01/17/2023,Australia,PayPal,555-0552
+1692,Amelia Phillips,AMELIA.PHILLIPS@EMAIL.COM,Electronics,Keyboard,1,39.99,2023-01-13,01/11/2023,USA,Bank Transfer,555-0248
+1692,Amelia Phillips,AMELIA.PHILLIPS@EMAIL.COM,Electronics,Keyboard,1,39.99,2023-01-13,01/11/2023,USA,Bank Transfer,555-0248
+1693,Lily Carter,lily.carter@email.com,Toys,,3,9.99,06/03/2023,2023-01-29,DE,Debit Card,
+1694,Eric  Parker,eric.parker@email.com,Apparel,Hoodie,2,40.0,2023-02-19,21/02/2023,Australia,PayPal,
+1695,Ryan Carter,ryan.carter@email.com,Toys,Action Figure,1,24.99,2023-06-24,2023-02-16,UK,Debit Card,555-0349
+1695,Ryan Carter,ryan.carter@email.com,Toys,Action Figure,1,24.99,2023-06-24,2023-02-16,UK,Debit Card,555-0349
+1696,Tom Moore,TOM.MOORE@EMAIL.COM,Apparel,Jeans,1,55.0,08/01/2023,08/02/2023,Germany,PayPal,555-0125
+1697,  Mia Adams  ,MIA.ADAMS@EMAIL.COM,Home & Kitchen,Cutting Board,2,14.99,2023-04-21,2023-06-09,Canada,PayPal,555-0251
+1698,Daniel Parker,daniel.parker@email.com,  Home & Kitchen  ,Air Fryer,1,120.0,06/04/2023,29/01/2023,Canada,,555-0538
+1699,Jane Evans,jane.evans@email.com,Home & Kitchen,Kettle,1,,2023-05-26,04/03/2023,Australia,Debit Card,555-0918
+1700,Eric Clark,eric.clark@email.com,Home & Kitchen,Air Fryer,1,120.0,2023-06-26,03/06/2023,U.S.A.,Bank Transfer,555-0884
+1701,Jason Clark,jason.clark@email.com,Beauty,Nail Polish,1,7.99,2023-02-20,,DE,Debit Card,
+1702,Natalie Clark,natalie.clark@email.com,Apparel,  Hoodie  ,1,40.0,03/04/2023,,canada,Bank Transfer,555-0350
+1703,Andrew Davis,andrew.davis@email.com,Books,Cookbook,2,22.0,2023-05-09,02/22/2023,Germany,Bank Transfer,
+1704,Andrew Hall,andrew.hall@email.com,Electronics,  Wireless Mouse  ,1,19.99,02/21/2023,06/22/2023,Germany,Bank Transfer,555-0906
+1705,Zoe Smith,zoe.smith@email.com,Beauty,Lipstick,1,,26/01/2023,,DE,PayPal,555-0665
+1706,Charlotte Wright,charlotte.wright@email.com,Beauty,Face Cream,1,27.0,2023-06-28,06/06/2023,australia,Credit Card,555-0533
+1707,Emily  Adams,,Toys,Lego Set,5,49.99,2023-06-08,2023-03-19,Australia,,555-0837
+1708,Jane Adams,jane.adams@email.com,Home  & Kitchen,  Cutting Board  ,-1,14.99,04/29/2023,11/06/2023,United States,,
+1709,Jane Davis,,Apparel,Winter Jacket,1,150.0,04/13/2023,,usa,PayPal,
+1710,  Tom Fisher  ,tom.fisher@email.com,Beauty,,3,27.0,2023-03-02,28/01/2023,DE,Credit Card,555-0559
+1711,Hannah Brown,hannah.brown@email.com,  Electronics  ,USB Cable,3,8.99,10/04/2023,05/25/2023,U.S.A.,Credit Card,555-0566
+1712,Amelia Fisher,amelia.fisher@email.com,Electronics,Wireless Mouse,2,19.99,01/03/2023,03/06/2023,USA,Bank Transfer,
+1713,Daniel Johnson,DANIEL.JOHNSON@EMAIL.COM,Toys,Remote Car,4,29.99,04/19/2023,2023-02-01,canada,Debit Card,555-0211
+1714,Chris Campbell,,Electronics,  Keyboard  ,2,39.99,2023-05-06,03/31/2023,UK,Credit Card,555-0690
+1715,Brandon Clark,brandon.clark@email.com,Beauty,Shampoo,5,11.5,05/18/2023,22/06/2023,australia,Debit Card,555-0940
+1716,Isabella Green,isabella.green@email.com,Toys,Lego Set,3,49.99,2023-04-25,04/04/2023,U.S.A.,,555-0479
+1717,Lisa Patel,lisa.patel@email.com,Home & Kitchen,Blender,3,89.99,01/08/2023,2023-04-18,DE,,
+1718,George Clark,george.clark@email.com,Home  & Kitchen,Blender,2,89.99,2023-03-22,27/06/2023,Australia,Bank Transfer,
+1719,George Martin,george.martin@email.com,Beauty,Perfume,5,65.0,2023-04-12,04/12/2023,CA,Credit Card,
+1720,Chloe Green,chloe.green@email.com,Toys,Lego Set,-1,49.99,2023-01-25,14/05/2023,UK,,555-0158
+1721,Mia Walker,mia.walker@email.com,Books,Biography,3,18.0,2023-01-29,,CA,,555-0667
+1722,Jane  Phillips,jane.phillips@email.com,Apparel,Jeans,-1,55.0,26/01/2023,05/08/2023,United Kingdom,Credit Card,555-0303
+1723,Lisa Campbell,lisa.campbell@email.com,Electronics,Laptop Stand,3,29.99,06/18/2023,2023-05-28,US,Credit Card,555-0901
+1724,Amelia Phillips,AMELIA.PHILLIPS@EMAIL.COM,Beauty,Lipstick,2,18.99,2023-02-01,2023-01-21,Australia,,555-0248
+1725,Natalie Fisher,NATALIE.FISHER@EMAIL.COM,Beauty,Face Cream,1,27.0,03/18/2023,18/01/2023,usa,PayPal,555-0153
+1726,Daniel Doe,daniel.doe@email.com,Electronics,Webcam,3,34.99,04/04/2023,16/06/2023,Australia,Credit Card,555-0193
+1727,Natalie  Fisher,natalie.fisher@email.com,Books,Cookbook,5,,2023-06-02,2023-04-15,CA,Bank Transfer,555-0919
+1728,Robert Clark,ROBERT.CLARK@EMAIL.COM,Toys,Action Figure,4,24.99,2023-02-01,01/01/2023,U.S.A.,Credit Card,555-0459
+1729,Daniel Nelson,daniel.nelson@email.com,Electronics,USB Cable,4,8.99,2023-05-07,2023-06-18,United States,PayPal,555-0392
+1730,Andrew Foster,ANDREW.FOSTER@EMAIL.COM,Home & Kitchen,Coffee  Maker,1,65.0,2023-06-14,2023-01-31,Canada,Bank Transfer,555-0438
+1731,Justin Patel,justin.patel@email.com,Toys,Puzzle,2,9.99,2023-04-26,2023-01-03,United Kingdom,PayPal,555-0472
+1732,Chris Campbell,chris.campbell@email.com,Home & Kitchen,Blender,1,89.99,2023-14-29,,United Kingdom,Credit Card,
+1733,  Jason Nelson  ,jason.nelson@email.com,Beauty,Shampoo,1,11.5,2023-01-08,2023-03-07,germany,PayPal,
+1734,  Mike Lee  ,mike.lee@email.com,  Electronics  ,Wireless Mouse,2,19.99,2023-01-26,2023-02-08,germany,Bank Transfer,555-0666
+1735,Mia  Adams,mia.adams@email.com,  Toys  ,  Remote Car  ,1,,04/06/2023,03/04/2023,australia,Bank Transfer,
+1736,Zoe Smith,zoe.smith@email.com,Toys,Lego Set,-1,49.99,05/07/2023,,United States,Credit Card,555-0411
+1736,Zoe Smith,zoe.smith@email.com,Toys,Lego Set,-1,49.99,05/07/2023,,United States,Credit Card,555-0411
+1737,Nina Allen,nina.allen@email.com,Books,,1,12.5,02/03/2023,2023-04-12,United Kingdom,Debit Card,555-0344
+1738,Jason Scott,jason.scott@email.com,Home & Kitchen,Coffee Maker,1,65.0,14/06/2023,2023-02-03,canada,Debit Card,
+1738,Jason Scott,jason.scott@email.com,Home & Kitchen,Coffee Maker,1,65.0,14/06/2023,2023-02-03,canada,Debit Card,
+1739,Jason Clark,jason.clark@email.com,Beauty,Face Cream,3,27.0,01/24/2023,14/04/2023,DE,Credit Card,555-0669
+1740,Justin Nelson,justin.nelson@email.com,Apparel,Running Shoes,-1,60.0,2023-05-23,2023-01-09,AUS,PayPal,555-0525
+1741,Zoe Wilson,zoe.wilson@email.com,Apparel,,2,150.0,2023-03-11,,germany,Credit Card,555-0151
+1742,Amanda Brown,amanda.brown@email.com,Beauty,,1,11.5,2023-13-23,,UK,,555-0161
+1743,Sarah White,sarah.white@email.com,Electronics,Laptop Stand,1,29.99,2023-05-29,06/10/2023,USA,Bank Transfer,
+1744,Brandon  Hall,brandon.hall@email.com,  Electronics  ,Keyboard,-1,39.99,2023-03-04,31/05/2023,United Kingdom,,555-0112
+1745,Emily Carter,emily.carter@email.com,Home & Kitchen,Cutting Board,2,14.99,12/06/2023,18/01/2023,usa,Bank Transfer,555-0119
+1746,Eric Green,eric.green@email.com,Toys,  Puzzle  ,2,9.99,2023-06-30,02/05/2023,usa,Debit Card,555-0646
+1747,Justin Patel,justin.patel@email.com,Beauty,  Shampoo  ,4,11.5,2023-13-27,01/25/2023,canada,Bank Transfer,
+1747,Justin Patel,justin.patel@email.com,Beauty,  Shampoo  ,4,11.5,2023-13-27,01/25/2023,canada,Bank Transfer,
+1748,Ryan Adams,ryan.adams@email.com,Home & Kitchen,  Blender  ,2,89.99,01/22/2023,2023-15-28,USA,Credit Card,555-0903
+1749,Adam Hill,adam.hill@email.com,Electronics,Smartwatch,4,199.99,08/03/2023,,UK,Credit Card,555-0793
+1749,Adam Hill,adam.hill@email.com,Electronics,Smartwatch,4,199.99,08/03/2023,,UK,Credit Card,555-0793
+1750,Grace Cook,grace.cook@email.com,Beauty,  Shampoo  ,2,11.5,02/03/2023,2023-05-06,canada,Bank Transfer,555-0878
+1751,Jason Perez,JASON.PEREZ@EMAIL.COM,Beauty,  Perfume  ,1,65.0,2023-06-09,2023-05-20,UK,Bank Transfer,555-0218
+1752,Emily Carter,emily.carter@email.com,Toys,Board Game,2,34.99,22/03/2023,2023-03-20,Canada,Debit Card,555-0119
+1753,,nina.king@email.com,Beauty,Lipstick,2,18.99,2023-01-26,01/21/2023,USA,PayPal,555-0370
+1754,Sarah Phillips,sarah.phillips@email.com,Toys,Lego Set,4,49.99,2023-01-26,11/02/2023,U.S.A.,Credit Card,555-0355
+1755,Rachel Parker,rachel.parker@email.com,  Beauty  ,,4,7.99,2023-02-11,2023-06-02,usa,Debit Card,555-0546
+1756,Ella Hall,ella.hall@email.com,Beauty,Perfume,1,65.0,2023-05-23,2023-06-11,AUS,Bank Transfer,555-0214
+1757,Lily Bell,LILY.BELL@EMAIL.COM,Beauty,Face Cream,1,27.0,27/02/2023,2023-01-06,australia,Bank Transfer,
+1757,Lily Bell,LILY.BELL@EMAIL.COM,Beauty,Face Cream,1,27.0,27/02/2023,2023-01-06,australia,Bank Transfer,
+1758,  Amelia Smith  ,amelia.smith@email.com,Toys,Board  Game,1,34.99,2023-06-02,01/31/2023,CA,,555-0839
+1759,,emily.carter@email.com,Electronics,Wireless Mouse,1,19.99,02/04/2023,2023-02-11,UK,Credit Card,555-0119
+1760,  Sofia Allen  ,sofia.allen@email.com,Books,Comic Book,1,9.99,2023-02-06,15/04/2023,uk,PayPal,555-0963
+1761,Brian Turner,brian.turner@email.com,Toys,Remote  Car,2,29.99,2023-03-16,,uk,Bank Transfer,555-0612
+1762,Joshua King,joshua.king@email.com,Beauty,Lipstick,4,18.99,20/06/2023,2023-01-24,Canada,Credit Card,555-0623
+1763,Sarah King,SARAH.KING@EMAIL.COM,Electronics,Bluetooth  Speaker,-1,45.5,2023-03-26,2023-05-25,australia,Debit Card,555-0373
+1764,Mia Walker,mia.walker@email.com,Apparel,  T-Shirt  ,5,15.0,2023-01-17,2023-01-16,U.S.A.,Debit Card,555-0667
+1765,Mia Hall,mia.hall@email.com,Books,  Biography  ,1,18.0,2023-06-30,02/11/2023,germany,Bank Transfer,555-0919
+1766,Nathan Young,nathan.young@email.com,Beauty,Shampoo,1,11.5,03/28/2023,2023-04-13,usa,Debit Card,555-0515
+1767,Olivia Young,olivia.young@email.com,Beauty,,1,11.5,2023-13-02,06/04/2023,United Kingdom,PayPal,555-0779
+1768,Eric Green,eric.green@email.com,Beauty,Perfume,-1,65.0,28/03/2023,2023-01-20,australia,PayPal,555-0646
+1769,Ella Moore,ella.moore@email.com,Electronics,Keyboard,5,39.99,2023-06-05,2023-02-12,australia,Bank Transfer,555-0610
+1769,Ella Moore,ella.moore@email.com,Electronics,Keyboard,5,39.99,2023-06-05,2023-02-12,australia,Bank Transfer,555-0610
+1770,  Charlotte Wright  ,charlotte.wright@email.com,Home & Kitchen,Blender,1,89.99,2023-01-04,2023-02-17,DE,Credit Card,555-0533
+1771,Isabella Campbell,isabella.campbell@email.com,Apparel,Hoodie,1,40.0,02/20/2023,16/02/2023,uk,PayPal,555-0296
+1771,Isabella Campbell,isabella.campbell@email.com,Apparel,Hoodie,1,40.0,02/20/2023,16/02/2023,uk,PayPal,555-0296
+1772,Mike Carter,MIKE.CARTER@EMAIL.COM,Apparel,Running  Shoes,1,60.0,06/06/2023,06/04/2023,DE,,555-0327
+1773,Ryan Wright,,Books,Self-Help Guide,4,16.5,12/02/2023,06/05/2023,canada,Debit Card,555-0518
+1774,Adam Scott,adam.scott@email.com,Toys,Lego Set,1,49.99,01/12/2023,,CA,PayPal,555-0891
+1775,David Fisher,david.fisher@email.com,Home & Kitchen,Air Fryer,3,120.0,16/06/2023,01/30/2023,canada,,
+1776,Robert Johnson,ROBERT.JOHNSON@EMAIL.COM,Apparel,Winter Jacket,4,150.0,2023-02-03,,germany,Bank Transfer,555-0980
+1777,Chloe Evans,CHLOE.EVANS@EMAIL.COM,Toys,  Remote Car  ,1,29.99,2023-03-04,,usa,PayPal,555-0389
+1778,Jason Nelson,jason.nelson@email.com,Toys,Puzzle,1,9.99,2023-01-26,2023-02-02,usa,Bank Transfer,
+1779,George Martin,george.martin@email.com,Toys,Remote Car,1,29.99,03/22/2023,2023-06-30,germany,Credit Card,555-0854
+1780,Lily Doe,lily.doe@email.com,Beauty,Shampoo,2,11.5,27/06/2023,01/24/2023,canada,Bank Transfer,
+1781,Jason Clark,JASON.CLARK@EMAIL.COM,Home & Kitchen,Air Fryer,2,120.0,2023-05-23,2023-06-08,DE,PayPal,555-0669
+1782,Adam Adams,adam.adams@email.com,Beauty,Perfume,5,65.0,11/05/2023,05/30/2023,Canada,Credit Card,555-0373
+1783,Olivia Baker,olivia.baker@email.com,Beauty,Perfume,1,65.0,2023-02-14,2023-02-16,United Kingdom,Bank Transfer,
+1784,,MIA.ADAMS@EMAIL.COM,Books,Fiction Novel,2,12.5,29/05/2023,03/05/2023,UK,,
+1785,Eric Green,eric.green@email.com,Electronics,USB Cable,2,8.99,2023-04-18,2023-05-05,USA,Debit Card,
+1786,Ryan Adams,ryan.adams@email.com,Home & Kitchen,Toaster,4,25.99,02/07/2023,2023-02-20,AUS,Debit Card,
+1787,Jonathan Campbell,JONATHAN.CAMPBELL@EMAIL.COM,Books,Self-Help Guide,-1,16.5,04/19/2023,2023-02-16,Australia,,
+1788,Grace King,grace.king@email.com,Apparel,Jeans,2,55.0,2023-01-20,20/04/2023,United Kingdom,PayPal,555-0652
+1789,Emma Hill,emma.hill@email.com,Home & Kitchen,Air Fryer,-1,120.0,2023-06-17,,UK,,555-0973
+1790,John Walker,JOHN.WALKER@EMAIL.COM,Home  & Kitchen,Coffee Maker,-1,65.0,2023-03-20,25/01/2023,Australia,Debit Card,555-0843
+1791,Emma Hill,emma.hill@email.com,Home & Kitchen,Kettle,4,22.5,18/01/2023,23/01/2023,AUS,Credit Card,555-0973
+1792,  William Nelson  ,william.nelson@email.com,Electronics,Laptop Stand,2,29.99,2023-03-28,2023-03-10,Australia,,555-0552
+1793,Ella Smith,ella.smith@email.com,Books,Comic Book,2,9.99,2023-05-12,03/26/2023,Germany,,555-0868
+1794,Tom Moore,tom.moore@email.com,Electronics,,3,34.99,21/06/2023,2023-01-31,UK,Bank Transfer,555-0125
+1795,Mike Adams,mike.adams@email.com,Home & Kitchen,Cutting  Board,1,14.99,2023-02-15,05/18/2023,DE,Bank Transfer,555-0586
+1796,Andrew  Campbell,andrew.campbell@email.com,Toys,,1,,06/25/2023,02/03/2023,DE,Bank Transfer,555-0299
+1797,Lisa Campbell,LISA.CAMPBELL@EMAIL.COM,Books,Cookbook,1,22.0,11/02/2023,03/13/2023,DE,Bank Transfer,555-0901
+1798,  Jonathan Baker  ,,Apparel,  Hoodie  ,-1,40.0,08/04/2023,06/18/2023,USA,,555-0619
+1799,Ava Allen,ava.allen@email.com,Electronics,Bluetooth Speaker,1,45.5,2023-05-13,05/16/2023,Germany,,555-0653
+1800,Hannah Hill,,  Home & Kitchen  ,  Kettle  ,5,22.5,2023-04-18,2023-01-29,USA,,
+1801,Ryan Foster,RYAN.FOSTER@EMAIL.COM,Books,Cookbook,2,22.0,2023-06-02,06/03/2023,canada,Debit Card,555-0294
+1802,Ava  Doe,ava.doe@email.com,Home & Kitchen,Coffee  Maker,3,65.0,2023-03-10,2023-06-30,CA,Debit Card,555-0702
+1803,Olivia Green,olivia.green@email.com,Electronics,Webcam,-1,34.99,2023-06-23,29/06/2023,United Kingdom,PayPal,555-0418
+1804,James Edwards,JAMES.EDWARDS@EMAIL.COM,  Books  ,Self-Help Guide,5,16.5,15/04/2023,29/05/2023,DE,PayPal,555-0982
+1805,Lily Evans,lily.evans@email.com,Books,Self-Help Guide,1,16.5,04/15/2023,06/06/2023,DE,Bank Transfer,555-0770
+1806,Daniel Adams,daniel.adams@email.com,Electronics,Laptop  Stand,1,29.99,13/01/2023,25/01/2023,Germany,Bank Transfer,555-0960
+1807,Zoe Martin,zoe.martin@email.com,Electronics,Keyboard,2,39.99,2023-03-14,2023-02-22,Canada,PayPal,555-0394
+1807,Zoe Martin,zoe.martin@email.com,Electronics,Keyboard,2,39.99,2023-03-14,2023-02-22,Canada,PayPal,555-0394
+1808,Mike Baker,mike.baker@email.com,Beauty,Shampoo,1,11.5,2023-03-01,2023-04-20,canada,Credit Card,555-0581
+1809,Olivia Campbell,olivia.campbell@email.com,Electronics,,5,19.99,2023-01-01,2023-05-15,CA,PayPal,555-0180
+1810,Mike Baker,MIKE.BAKER@EMAIL.COM,Home & Kitchen,Toaster,2,25.99,19/06/2023,2023-01-14,canada,Debit Card,555-0581
+1811,David  Green,david.green@email.com,Electronics,USB Cable,2,8.99,2023-04-28,17/03/2023,Canada,Credit Card,555-0437
+1812,Andrew Fisher,ANDREW.FISHER@EMAIL.COM,Books,Biography,1,18.0,2023-05-01,2023-04-02,Germany,Debit Card,555-0865
+1813,,daniel.martin@email.com,  Beauty  ,,3,27.0,2023-03-11,2023-06-20,australia,PayPal,555-0352
+1814,Ava Foster,ava.foster@email.com,Apparel,Running Shoes,-1,60.0,06/04/2023,01/07/2023,usa,Credit Card,555-0921
+1815,Emily Walker,emily.walker@email.com,Apparel,Winter Jacket,3,150.0,2023-06-27,02/22/2023,australia,Bank Transfer,555-0627
+1816,Charlotte Parker,charlotte.parker@email.com,Books,Fiction  Novel,1,,2023-06-29,27/06/2023,US,PayPal,555-0374
+1817,Brian Turner,brian.turner@email.com,Toys,Board Game,1,34.99,06/22/2023,2023-06-03,AUS,PayPal,555-0612
+1818,Jane Evans,jane.evans@email.com,Electronics,Laptop Stand,4,29.99,03/28/2023,2023-05-05,DE,,555-0918
+1819,Justin Carter,justin.carter@email.com,Books,Fiction Novel,2,12.5,13/01/2023,,germany,Credit Card,555-0576
+1820,Victoria Mitchell,victoria.mitchell@email.com,Toys,Lego Set,1,49.99,2023-06-13,05/06/2023,usa,Bank Transfer,
+1821,Adam Scott,adam.scott@email.com,Home  & Kitchen,Coffee Maker,3,65.0,19/06/2023,06/11/2023,australia,,555-0891
+1822,  Daniel Nelson  ,daniel.nelson@email.com,Apparel,Summer Dress,3,45.0,12/02/2023,2023-05-07,Australia,Debit Card,555-0392
+1823,Andrew Campbell,andrew.campbell@email.com,Electronics,Bluetooth Speaker,2,45.5,2023-14-10,2023-06-24,U.S.A.,PayPal,555-0299
+1824,Tom Nelson,tom.nelson@email.com,Apparel,T-Shirt,2,15.0,04/04/2023,2023-06-27,australia,Debit Card,555-0458
+1825,,JANE.PATEL@EMAIL.COM,Books,Fiction Novel,-1,12.5,2023-06-05,2023-04-28,uk,Credit Card,555-0508
+1826,,,,,,,,,,,
+1826,Amanda Campbell,amanda.campbell@email.com,Electronics,USB Cable,1,8.99,2023-04-21,2023-02-06,germany,Bank Transfer,555-0411
+1827,Emma Smith,emma.smith@email.com,  Toys  ,Puzzle,2,9.99,06/09/2023,03/28/2023,Australia,,555-0825
+1828,Nina Nelson,nina.nelson@email.com,Beauty,Face Cream,-1,27.0,2023-06-22,22/01/2023,Germany,Credit Card,
+1829,Sarah Davis,sarah.davis@email.com,Home & Kitchen,,1,120.0,02/08/2023,02/25/2023,AUS,Bank Transfer,
+1830,  Nathan Young  ,nathan.young@email.com,Electronics,Laptop Stand,3,29.99,04/02/2023,2023-06-13,germany,Bank Transfer,555-0515
+1831,Natalie Clark,natalie.clark@email.com,Books,Cookbook,1,22.0,04/14/2023,2023-04-02,CA,,555-0350
+1832,Jason Clark,jason.clark@email.com,Toys,Action Figure,1,24.99,09/01/2023,,germany,Debit Card,555-0669
+1833,Ryan Wright,ryan.wright@email.com,Toys,Remote Car,-1,29.99,26/03/2023,2023-13-06,USA,Bank Transfer,555-0518
+1834,Victoria Lee,VICTORIA.LEE@EMAIL.COM,Apparel,T-Shirt,5,15.0,05/12/2023,2023-04-26,Australia,Debit Card,555-0334
+1835,Michael Nelson,michael.nelson@email.com,Toys,Action Figure,4,,2023-04-20,04/10/2023,uk,PayPal,555-0377
+1836,Jason Nelson,jason.nelson@email.com,Books,,3,18.0,2023-05-10,2023-06-20,AUS,Credit Card,555-0641
+1837,Charlotte Scott,charlotte.scott@email.com,Toys,Puzzle,2,9.99,2023-04-17,02/09/2023,UK,,555-0280
+1837,Charlotte Scott,charlotte.scott@email.com,Toys,Puzzle,2,9.99,2023-04-17,02/09/2023,UK,,555-0280
+1838,Jane Baker,jane.baker@email.com,  Books  ,Fiction  Novel,1,12.5,2023-02-19,03/10/2023,canada,,555-0854
+1839,Adam Phillips,adam.phillips@email.com,Beauty,Nail Polish,1,7.99,2023-01-17,2023-05-28,AUS,Debit Card,555-0406
+1840,  Mike Lopez  ,mike.lopez@email.com,Toys,Lego Set,3,49.99,2023-03-06,2023-06-10,CA,Debit Card,555-0696
+1841,Ava Clark,AVA.CLARK@EMAIL.COM,Toys,Action Figure,1,24.99,01/11/2023,2023-06-20,UK,,555-0985
+1842,  Zoe Smith  ,zoe.smith@email.com,Beauty,Shampoo,3,11.5,28/06/2023,03/04/2023,germany,Debit Card,555-0665
+1843,James Adams,james.adams@email.com,Home & Kitchen,Kettle,1,22.5,2023-02-24,2023-05-16,CA,Bank Transfer,555-0378
+1844,  Jason Bell  ,jason.bell@email.com,Home & Kitchen,Kettle,5,22.5,2023-05-29,2023-02-28,DE,Bank Transfer,
+1845,Ryan Smith,ryan.smith@email.com,Books,  Comic Book  ,3,9.99,2023-04-18,2023-05-15,United States,Bank Transfer,555-0460
+1846,Jane Edwards,jane.edwards@email.com,Toys,Board Game,1,34.99,10/05/2023,2023-02-22,Germany,Debit Card,555-0256
+1847,  Daniel Phillips  ,daniel.phillips@email.com,Home & Kitchen,  Cutting Board  ,-1,14.99,01/26/2023,,AUS,,
+1848,Justin Carter,justin.carter@email.com,Home & Kitchen,Coffee Maker,-1,65.0,2023-03-12,2023-04-27,Canada,Bank Transfer,
+1849,Daniel Phillips,daniel.phillips@email.com,Home & Kitchen,  Kettle  ,2,22.5,2023-06-11,2023-04-23,United Kingdom,Debit Card,555-0981
+1850,Ella Nelson,ella.nelson@email.com,Apparel,Running Shoes,2,60.0,02/09/2023,01/13/2023,USA,Bank Transfer,555-0246
+1851,Daniel Roberts,daniel.roberts@email.com,  Home & Kitchen  ,Kettle,2,22.5,20/04/2023,2023-13-28,United Kingdom,PayPal,555-0993
+1852,Eric  Perez,ERIC.PEREZ@EMAIL.COM,Apparel,Jeans,5,55.0,06/30/2023,2023-05-11,CA,PayPal,555-0723
+1853,Justin Nelson,justin.nelson@email.com,Apparel,Running Shoes,-1,60.0,2023-03-05,,uk,,555-0523
+1854,Adam Phillips,ADAM.PHILLIPS@EMAIL.COM,Beauty,Nail Polish,1,7.99,2023-03-28,2023-01-20,Australia,Credit Card,555-0406
+1855,,scott.young@email.com,Books,Self-Help Guide,2,,2023-02-02,03/03/2023,CA,Bank Transfer,555-0816
+1856,David Adams,david.adams@email.com,Books,Self-Help Guide,5,16.5,2023-04-07,01/01/2023,DE,Debit Card,555-0296
+1857,Mia Lee,MIA.LEE@EMAIL.COM,Beauty,  Perfume  ,4,65.0,2023-04-02,2023-06-07,australia,Debit Card,555-0268
+1858,Nina Adams,nina.adams@email.com,Home & Kitchen,Coffee Maker,1,65.0,05/06/2023,,Australia,Bank Transfer,555-0782
+1859,Scott Moore,scott.moore@email.com,Toys,Lego Set,1,49.99,01/01/2023,01/17/2023,germany,Debit Card,555-0658
+1860,Amelia Edwards,amelia.edwards@email.com,Apparel,  Summer Dress  ,4,45.0,2023-06-25,08/02/2023,U.S.A.,Credit Card,555-0676
+1861,Joshua  Cook,JOSHUA.COOK@EMAIL.COM,Books,Self-Help Guide,1,16.5,2023-04-06,2023-05-18,US,Credit Card,555-0404
+1862,  Robert Hill  ,robert.hill@email.com,Electronics,  USB Cable  ,4,8.99,03/19/2023,2023-01-14,United Kingdom,Debit Card,
+1863,Amelia Fisher,AMELIA.FISHER@EMAIL.COM,Electronics,  Bluetooth Speaker  ,2,45.5,27/03/2023,,germany,Debit Card,
+1864,Daniel Roberts,daniel.roberts@email.com,Electronics,,4,19.99,05/13/2023,2023-03-13,Canada,,555-0993
+1865,Mia Lee,mia.lee@email.com,Apparel,Jeans,2,55.0,02/19/2023,2023-05-13,Germany,Bank Transfer,555-0268
+1866,Brian Perez,brian.perez@email.com,Electronics,Bluetooth Speaker,2,45.5,19/02/2023,,australia,Debit Card,
+1867,Andrew  Campbell,andrew.campbell@email.com,Electronics,Laptop Stand,1,29.99,2023-03-27,04/10/2023,australia,,555-0299
+1868,Brandon Clark,brandon.clark@email.com,Apparel,T-Shirt,4,15.0,2023-02-23,28/05/2023,canada,Bank Transfer,555-0940
+1869,,robert.cook@email.com,Beauty,Nail Polish,2,7.99,2023-03-15,04/20/2023,CA,,555-0927
+1870,William Lee,WILLIAM.LEE@EMAIL.COM,  Beauty  ,Nail Polish,1,7.99,2023-02-20,05/08/2023,DE,,555-0151
+1870,William Lee,WILLIAM.LEE@EMAIL.COM,  Beauty  ,Nail Polish,1,7.99,2023-02-20,05/08/2023,DE,,555-0151
+1871,William Nelson,william.nelson@email.com,Beauty,Lipstick,2,18.99,04/12/2023,2023-04-24,U.S.A.,PayPal,555-0552
+1872,Ryan Mitchell,ryan.mitchell@email.com,Toys,Action Figure,1,24.99,2023-05-10,2023-06-14,germany,,
+1873,Grace King,grace.king@email.com,Apparel,Jeans,1,55.0,04/06/2023,,CA,Debit Card,555-0652
+1874,,olivia.nelson@email.com,Toys,  Action Figure  ,1,24.99,05/07/2023,2023-05-20,United States,Debit Card,555-0683
+1875,James Edwards,james.edwards@email.com,Home & Kitchen,Cutting  Board,-1,14.99,2023-01-31,2023-01-19,australia,Debit Card,
+1876,Hannah Hill,hannah.hill@email.com,  Beauty  ,Face Cream,5,27.0,2023-02-22,2023-05-04,Germany,PayPal,555-0444
+1877,Victoria Lee,victoria.lee@email.com,Toys,Remote  Car,1,29.99,2023-05-17,2023-02-04,usa,,555-0334
+1878,,JONATHAN.FOSTER@EMAIL.COM,Apparel,Jeans,1,55.0,28/05/2023,31/01/2023,Australia,PayPal,555-0358
+1879,Daniel Johnson,daniel.johnson@email.com,Apparel,Winter Jacket,3,150.0,2023-15-21,2023-05-05,AUS,,555-0211
+1880,Olivia Young,olivia.young@email.com,Beauty,  Lipstick  ,4,18.99,04/04/2023,02/07/2023,Australia,Credit Card,555-0779
+1881,  Lily Bell  ,lily.bell@email.com,Apparel,Running Shoes,2,,2023-06-15,2023-06-29,AUS,Credit Card,555-0412
+1882,,,,,,,,,,,
+1882,  Victoria Hill  ,victoria.hill@email.com,Home & Kitchen,Air Fryer,-1,120.0,06/18/2023,02/07/2023,U.S.A.,Credit Card,555-0606
+1882,  Victoria Hill  ,victoria.hill@email.com,Home & Kitchen,Air Fryer,-1,120.0,06/18/2023,02/07/2023,U.S.A.,Credit Card,555-0606
+1883,Adam Phillips,adam.phillips@email.com,Books,Comic Book,1,9.99,05/03/2023,03/22/2023,USA,Debit Card,555-0406
+1884,Lisa Nelson,lisa.nelson@email.com,Books,Comic Book,2,,2023-01-19,15/03/2023,Germany,Bank Transfer,555-0220
+1885,Matthew Davis,MATTHEW.DAVIS@EMAIL.COM,Home & Kitchen,Blender,-1,89.99,2023-01-06,2023-05-24,Germany,PayPal,555-0665
+1886,Ava Foster,,Apparel,  Jeans  ,3,55.0,01/06/2023,,australia,Debit Card,555-0921
+1887,,BRANDON.HALL@EMAIL.COM,Books,Fiction Novel,4,12.5,2023-03-26,11/03/2023,United States,,
+1888,  Olivia Martin  ,olivia.martin@email.com,Apparel,Winter  Jacket,5,150.0,2023-02-11,05/08/2023,DE,Credit Card,555-0584
+1889,Amelia Smith,amelia.smith@email.com,Beauty,Lipstick,3,18.99,28/01/2023,2023-03-14,AUS,Debit Card,555-0839
+1890,Justin Lee,justin.lee@email.com,Electronics,Laptop Stand,-1,29.99,04/10/2023,,CA,PayPal,555-0865
+1890,Justin Lee,justin.lee@email.com,Electronics,Laptop Stand,-1,29.99,04/10/2023,,CA,PayPal,555-0865
+1891,Jonathan  Campbell,jonathan.campbell@email.com,Toys,Puzzle,1,9.99,2023-02-15,2023-01-02,CA,Credit Card,
+1892,,ryan.mitchell@email.com,Electronics,Wireless Mouse,2,19.99,06/08/2023,2023-15-04,canada,Debit Card,555-0558
+1893,Daniel Johnson,daniel.johnson@email.com,Toys,Action Figure,1,24.99,2023-14-06,02/25/2023,DE,PayPal,555-0825
+1894,John  White,,Apparel,Winter Jacket,1,150.0,2023-04-20,03/30/2023,australia,Credit Card,555-0177
+1895,Brian Adams,brian.adams@email.com,Home & Kitchen,Air Fryer,2,120.0,2023-15-03,2023-06-11,United States,,555-0267
+1896,  Daniel Parker  ,daniel.parker@email.com,Apparel,Winter Jacket,2,150.0,2023-03-04,03/04/2023,USA,Bank Transfer,555-0538
+1897,Amelia Baker,amelia.baker@email.com,Beauty,Nail Polish,2,7.99,2023-03-29,02/23/2023,australia,PayPal,555-0151
+1898,Adam Doe,adam.doe@email.com,Home & Kitchen,Toaster,3,25.99,06/05/2023,2023-04-09,Canada,Bank Transfer,555-0185
+1899,Emily Adams,emily.adams@email.com,Home & Kitchen,  Cutting Board  ,4,14.99,01/29/2023,,germany,Bank Transfer,555-0837
+1900,Adam Phillips,adam.phillips@email.com,Home & Kitchen,Blender,1,89.99,18/06/2023,20/02/2023,United Kingdom,PayPal,555-0406
+1901,Nathan Edwards,nathan.edwards@email.com,Electronics,Smartwatch,1,199.99,2023-02-04,02/06/2023,DE,Bank Transfer,
+1902,Mike Scott,mike.scott@email.com,Home & Kitchen,Cutting Board,4,14.99,2023-13-05,23/06/2023,USA,Credit Card,555-0395
+1903,Natalie  Campbell,natalie.campbell@email.com,Toys,Remote Car,4,29.99,2023-04-08,06/03/2023,usa,,555-0395
+1904,,victoria.mitchell@email.com,Apparel,Running Shoes,1,60.0,2023-04-11,2023-05-16,United Kingdom,Credit Card,555-0258
+1905,  Andrew Campbell  ,andrew.campbell@email.com,Books,Comic Book,3,9.99,2023-02-18,03/05/2023,canada,Bank Transfer,555-0299
+1906,Sarah White,SARAH.WHITE@EMAIL.COM,Toys,Lego Set,1,49.99,06/05/2023,2023-01-24,United States,,555-0256
+1907,George Clark,george.clark@email.com,Electronics,Webcam,3,34.99,23/02/2023,2023-05-19,uk,Debit Card,
+1908,,emma.hill@email.com,Beauty,Perfume,3,65.0,19/05/2023,2023-13-05,U.S.A.,,555-0973
+1909,  Robert Campbell  ,robert.campbell@email.com,Apparel,,1,40.0,05/04/2023,2023-01-02,CA,Bank Transfer,555-0744
+1910,  Olivia Clark  ,OLIVIA.CLARK@EMAIL.COM,  Books  ,Self-Help Guide,5,16.5,09/05/2023,2023-05-04,USA,PayPal,555-0785
+1911,Eric Parker,eric.parker@email.com,Electronics,Laptop Stand,5,29.99,2023-01-25,2023-05-30,australia,PayPal,
+1912,David Patel,david.patel@email.com,Beauty,,1,18.99,2023-06-22,04/28/2023,UK,Debit Card,555-0403
+1913,,jonathan.baker@email.com,Apparel,T-Shirt,1,15.0,2023-06-29,2023-15-08,UK,,555-0619
+1914,Robert Johnson,robert.johnson@email.com,Toys,Puzzle,3,9.99,2023-02-17,2023-05-26,US,PayPal,
+1915,Ryan  Phillips,ryan.phillips@email.com,Beauty,,4,65.0,2023-03-21,06/01/2023,Germany,Bank Transfer,555-0269
+1916,  Nathan Young  ,nathan.young@email.com,Electronics,Laptop Stand,1,29.99,03/13/2023,2023-01-30,germany,,555-0515
+1917,George Perez,george.perez@email.com,Electronics,  Wireless Mouse  ,1,19.99,05/15/2023,2023-01-30,Germany,,555-0716
+1918,  Justin Scott  ,JUSTIN.SCOTT@EMAIL.COM,Electronics,  USB Cable  ,2,,2023-02-26,2023-04-17,uk,,555-0763
+1919,Nina Perez,nina.perez@email.com,Books,Fiction Novel,3,12.5,2023-01-23,2023-15-24,Canada,Bank Transfer,555-0371
+1920,Charlotte Smith,CHARLOTTE.SMITH@EMAIL.COM,Beauty,Face Cream,1,27.0,2023-05-03,02/02/2023,australia,Bank Transfer,
+1921,Daniel Adams,daniel.adams@email.com,Books,Comic Book,-1,,2023-06-14,03/25/2023,canada,PayPal,555-0960
+1922,Chloe Cook,CHLOE.COOK@EMAIL.COM,Books,Biography,5,18.0,18/02/2023,2023-03-23,US,PayPal,555-0223
+1923,Emily Adams,emily.adams@email.com,Apparel,Running  Shoes,-1,60.0,2023-03-20,2023-15-03,USA,PayPal,555-0788
+1924,George Cook,george.cook@email.com,Electronics,Wireless Mouse,1,19.99,2023-06-14,,USA,PayPal,555-0703
+1925,Grace King,grace.king@email.com,Electronics,Wireless Mouse,5,19.99,03/08/2023,04/19/2023,usa,Credit Card,555-0652
+1926,Olivia Baker,olivia.baker@email.com,Toys,Action Figure,4,24.99,2023-01-13,23/02/2023,australia,,
+1927,Zoe Wilson,zoe.wilson@email.com,Apparel,  Jeans  ,2,55.0,2023-05-21,05/07/2023,uk,,555-0151
+1928,Joshua Cook,joshua.cook@email.com,  Books  ,Comic Book,-1,9.99,2023-03-04,2023-05-18,United Kingdom,Credit Card,
+1929,  Lisa Nelson  ,LISA.NELSON@EMAIL.COM,Toys,Puzzle,1,9.99,05/06/2023,11/03/2023,Australia,PayPal,555-0220
+1930,Daniel Baker,daniel.baker@email.com,Electronics,Webcam,1,34.99,23/02/2023,,U.S.A.,Credit Card,555-0694
+1931,Daniel Roberts,DANIEL.ROBERTS@EMAIL.COM,  Home & Kitchen  ,Kettle,3,22.5,13/04/2023,03/09/2023,UK,Debit Card,555-0993
+1932,Ava Baker,ava.baker@email.com,Books,Fiction Novel,1,12.5,2023-01-21,30/03/2023,UK,Debit Card,555-0152
+1933,George Martin,george.martin@email.com,Beauty,Lipstick,5,18.99,2023-02-12,2023-04-19,AUS,Bank Transfer,555-0621
+1934,Emma Smith,emma.smith@email.com,  Toys  ,Action Figure,1,24.99,21/03/2023,06/07/2023,Australia,PayPal,555-0825
+1935,,james.edwards@email.com,Apparel,Jeans,3,55.0,06/16/2023,2023-03-04,U.S.A.,Debit Card,555-0982
+1936,Eric Phillips,ERIC.PHILLIPS@EMAIL.COM,Electronics,Webcam,3,34.99,10/06/2023,21/02/2023,U.S.A.,Credit Card,555-0324
+1937,  Jonathan Baker  ,jonathan.baker@email.com,Beauty,Perfume,1,65.0,04/26/2023,04/20/2023,UK,Credit Card,555-0619
+1938,Daniel  Adams,DANIEL.ADAMS@EMAIL.COM,Books,Fiction Novel,1,12.5,2023-06-24,16/03/2023,DE,Bank Transfer,555-0960
+1939,,JUSTIN.CARTER@EMAIL.COM,  Toys  ,Lego Set,2,49.99,2023-03-30,2023-04-13,uk,Bank Transfer,555-0576
+1940,Chloe Cook,chloe.cook@email.com,  Beauty  ,Shampoo,2,11.5,2023-01-25,05/21/2023,DE,PayPal,555-0384
+1941,Lisa Campbell,lisa.campbell@email.com,Home & Kitchen,  Blender  ,-1,89.99,2023-05-14,2023-02-26,United States,,555-0352
+1942,Kevin Nelson,,Home & Kitchen,Blender,1,,2023-03-07,2023-01-03,Canada,Credit Card,555-0230
+1943,John Walker,JOHN.WALKER@EMAIL.COM,Toys,Lego Set,2,49.99,08/03/2023,2023-06-07,United Kingdom,,555-0843
+1944,Ryan Mitchell,ryan.mitchell@email.com,  Apparel  ,T-Shirt,1,15.0,04/23/2023,05/07/2023,australia,Debit Card,555-0558
+1945,Emily Walker,emily.walker@email.com,Books,Cookbook,5,22.0,2023-03-17,25/01/2023,Canada,Credit Card,555-0627
+1946,Hannah Hill,hannah.hill@email.com,Books,Comic Book,-1,9.99,2023-14-07,05/05/2023,usa,PayPal,555-0444
+1947,William Lee,,Apparel,Running Shoes,1,60.0,06/25/2023,04/26/2023,United States,Credit Card,555-0151
+1948,Lily Doe,lily.doe@email.com,Toys,Remote Car,2,29.99,2023-05-29,,australia,,555-0419
+1949,Lily Bell,lily.bell@email.com,Books,Fiction Novel,5,12.5,2023-03-04,01/25/2023,United Kingdom,,555-0132
+1950,Daniel Nelson,DANIEL.NELSON@EMAIL.COM,Toys,Remote Car,1,29.99,2023-01-13,2023-01-04,CA,PayPal,
+1951,Adam Phillips,adam.phillips@email.com,Toys,Lego Set,1,49.99,2023-03-04,17/03/2023,Germany,Bank Transfer,555-0406
+1952,Ava Baker,ava.baker@email.com,Home & Kitchen,Air Fryer,3,120.0,23/04/2023,17/02/2023,UK,PayPal,555-0152
+1953,Mia Clark,MIA.CLARK@EMAIL.COM,Toys,Board Game,2,34.99,2023-03-08,23/05/2023,United Kingdom,,
+1954,Isabella Johnson,ISABELLA.JOHNSON@EMAIL.COM,Apparel,Jeans,-1,55.0,01/09/2023,06/12/2023,uk,Bank Transfer,555-0466
+1955,George Campbell,george.campbell@email.com,  Apparel  ,Running Shoes,1,60.0,13/02/2023,2023-02-28,CA,Debit Card,
+1956,Adam Wilson,ADAM.WILSON@EMAIL.COM,Home & Kitchen,,1,22.5,2023-04-05,16/04/2023,UK,,555-0999
+1957,Justin Martin,JUSTIN.MARTIN@EMAIL.COM,Toys,,1,29.99,23/03/2023,2023-03-25,Australia,PayPal,555-0380
+1958,Joshua Mitchell,JOSHUA.MITCHELL@EMAIL.COM,Toys,Remote Car,1,,2023-05-03,2023-06-19,Canada,,555-0224
+1959,Isabella Johnson,isabella.johnson@email.com,Home & Kitchen,Toaster,1,25.99,06/22/2023,04/15/2023,australia,,555-0466
+1959,Isabella Johnson,isabella.johnson@email.com,Home & Kitchen,Toaster,1,25.99,06/22/2023,04/15/2023,australia,,555-0466
